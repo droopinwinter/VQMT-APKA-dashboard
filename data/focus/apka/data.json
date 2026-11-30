@@ -12017,7 +12017,8 @@
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-01"
       ],
       "values": [
         1.0,
@@ -12033,11 +12034,12 @@
         0.977258,
         0.977258,
         0.977258,
+        0.977258,
         0.977258
       ],
       "metrics": {
         "cagr": -20.55,
-        "sharpe": -8.602,
+        "sharpe": -8.221,
         "max_dd": -2.27,
         "total_return": -2.27,
         "years": 0.1
@@ -15018,30 +15020,35 @@
       "2026-11-25": "AST SpaceMobile(衛星直連手機)(0%), Alphabet(搜尋廣告)(0%), Alphabet(搜尋廣告)(0%), 微軟(軟體)(0%), 應用材料(半導體設備)(0%), GE Vernova(能源)(0%)",
       "2026-11-27": "AST SpaceMobile(衛星直連手機)(0%), Alphabet(搜尋廣告)(0%), Alphabet(搜尋廣告)(0%), 微軟(軟體)(0%), 應用材料(半導體設備)(0%), GE Vernova(能源)(0%)"
     },
-    "holdings": [],
-    "cleared": {
-      "date": "2026-11-20",
-      "reasons": [
-        "Market_Filter"
-      ],
-      "sold": [
-        "CIFR Cipher Mining(算力轉AI)",
-        "LUNR Intuitive Machines(登月)"
-      ]
-    },
+    "holdings": [
+      {
+        "symbol": "FLNC",
+        "shares": 864.0,
+        "weight": 4.66,
+        "price": 5.27,
+        "last_update": "2026-12-01 06:36:05"
+      },
+      {
+        "symbol": "SERV",
+        "shares": 1584.0,
+        "weight": 4.12,
+        "price": 2.54,
+        "last_update": "2026-12-01 06:36:05"
+      }
+    ],
     "meta": {
       "high_water_mark": 100000.0,
       "current_equity": 97725.82486343384,
-      "cash": 97725.82486343384,
+      "cash": 89149.18494033813,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794177768.258954,
-      "market_regime": "HIGH_VOL",
+      "market_regime": "TREND",
       "hard_kill_state": false,
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-11-24",
-      "last_update": "2026-11-28 06:39:09.250416"
+      "last_update": "2026-12-01 06:36:05.502277"
     }
   },
   "TW": {
@@ -41623,9 +41630,11 @@
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-01"
       ],
       "values": [
+        1.0,
         1.0,
         1.0,
         1.0,
@@ -44663,7 +44672,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-11-24",
-      "last_update": "2026-11-28 05:38:37.486410"
+      "last_update": "2026-12-01 05:38:29.835824"
     }
   },
   "TWETF": {
