@@ -12022,7 +12022,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-28",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
       "values": [
         1.0,
@@ -12039,13 +12040,14 @@
         0.977258,
         0.977258,
         0.977258,
-        0.977258
+        0.977258,
+        0.982183
       ],
       "metrics": {
-        "cagr": -20.55,
-        "sharpe": -8.221,
+        "cagr": -16.45,
+        "sharpe": -5.406,
         "max_dd": -2.27,
-        "total_return": -2.27,
+        "total_return": -1.78,
         "years": 0.1
       }
     },
@@ -15039,21 +15041,35 @@
         "weight": 4.12,
         "price": 2.54,
         "last_update": "2026-12-01 06:36:05"
+      },
+      {
+        "symbol": "ASTS",
+        "shares": 133.0,
+        "weight": 3.99,
+        "price": 29.55,
+        "last_update": "2026-12-02 06:43:08"
+      },
+      {
+        "symbol": "EOSE",
+        "shares": 2029.0,
+        "weight": 3.7,
+        "price": 1.79,
+        "last_update": "2026-12-02 06:43:08"
       }
     ],
     "meta": {
       "high_water_mark": 100000.0,
-      "current_equity": 97725.82486343384,
-      "cash": 89149.18494033813,
+      "current_equity": 98218.30501174928,
+      "cash": 81587.12511920929,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794177768.258954,
-      "market_regime": "TREND",
+      "market_regime": "REVERSION",
       "hard_kill_state": false,
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-11-24",
-      "last_update": "2026-12-01 06:36:05.502277"
+      "last_update": "2026-12-02 06:43:08.594915"
     }
   },
   "TW": {
@@ -41647,9 +41663,11 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-28",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
       "values": [
+        1.0,
         1.0,
         1.0,
         1.0,
@@ -44689,7 +44707,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-11-24",
-      "last_update": "2026-12-01 05:38:29.835824"
+      "last_update": "2026-12-02 05:42:49.490606"
     }
   },
   "TWETF": {

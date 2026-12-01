@@ -12022,7 +12022,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-28",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
       "values": [
         1.0,
@@ -12039,13 +12040,14 @@
         0.944078,
         0.944078,
         0.944078,
-        0.944078
+        0.944078,
+        0.963187
       ],
       "metrics": {
-        "cagr": -43.76,
-        "sharpe": -6.403,
+        "cagr": -31.28,
+        "sharpe": -3.349,
         "max_dd": -6.37,
-        "total_return": -5.59,
+        "total_return": -3.68,
         "years": 0.1
       }
     },
@@ -15049,25 +15051,32 @@
     "holdings": [
       {
         "symbol": "PSX",
-        "shares": 384.0,
-        "weight": 100.0,
-        "price": 245.92,
-        "last_update": "2026-12-01 06:41:39"
+        "shares": 208.0,
+        "weight": 54.27,
+        "price": 250.83,
+        "last_update": "2026-12-02 06:48:32"
+      },
+      {
+        "symbol": "MPC",
+        "shares": 116.0,
+        "weight": 45.73,
+        "price": 379.86,
+        "last_update": "2026-12-02 06:48:32"
       }
     ],
     "meta": {
       "high_water_mark": 100835.59548950195,
-      "current_equity": 94407.794921875,
-      "cash": 0.0,
+      "current_equity": 96318.720703125,
+      "cash": 82.322021484375,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794178094.5620763,
-      "market_regime": "TREND",
+      "market_regime": "REVERSION",
       "hard_kill_state": false,
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-11-10",
-      "last_update": "2026-12-01 06:41:39.684823"
+      "last_update": "2026-12-02 06:48:32.583753"
     }
   },
   "TW": {
