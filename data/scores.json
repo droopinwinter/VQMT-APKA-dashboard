@@ -1,2412 +1,2412 @@
 {
   "US": {
     "A": {
-      "apka": 33.2,
-      "vqmt": 57.4
+      "apka": 25.7,
+      "vqmt": 58.4
     },
     "AAPL": {
-      "apka": 90.5,
-      "vqmt": 70.5
+      "apka": 87.5,
+      "vqmt": 77.4
     },
     "ABBV": {
-      "apka": 79.6,
-      "vqmt": 67.7
+      "apka": 67.8,
+      "vqmt": 68.3
     },
     "ABNB": {
-      "apka": 33.2,
-      "vqmt": 94.7
-    },
-    "ABT": {
-      "apka": 63.4,
-      "vqmt": 15.8
-    },
-    "ACGL": {
-      "apka": 79.6,
-      "vqmt": 61.7
-    },
-    "ACN": {
-      "apka": 79.6,
-      "vqmt": 36.3
-    },
-    "ADBE": {
-      "apka": 87.2,
-      "vqmt": 23.9
-    },
-    "ADI": {
-      "apka": 0.3,
-      "vqmt": 91.0
-    },
-    "ADM": {
-      "apka": 79.6,
-      "vqmt": 88.9
-    },
-    "ADP": {
-      "apka": 72.7,
-      "vqmt": 52.9
-    },
-    "ADSK": {
-      "apka": 87.2,
-      "vqmt": 18.9
-    },
-    "AEE": {
-      "apka": 33.2,
-      "vqmt": 42.1
-    },
-    "AEP": {
-      "apka": 33.2,
-      "vqmt": 45.9
-    },
-    "AES": {
-      "apka": 33.2,
-      "vqmt": 64.5
-    },
-    "AFL": {
-      "apka": 63.4,
-      "vqmt": 47.9
-    },
-    "AIG": {
-      "apka": 63.4,
-      "vqmt": 50.9
-    },
-    "AIZ": {
-      "apka": 33.2,
-      "vqmt": 79.1
-    },
-    "AJG": {
-      "apka": 72.7,
-      "vqmt": 43.3
-    },
-    "AKAM": {
-      "apka": 12.8,
-      "vqmt": 29.2
-    },
-    "ALB": {
-      "apka": 63.4,
-      "vqmt": 18.4
-    },
-    "ALGN": {
-      "apka": 71.5,
-      "vqmt": 36.8
-    },
-    "ALL": {
-      "apka": 63.4,
-      "vqmt": 79.4
-    },
-    "ALLE": {
-      "apka": 33.2,
-      "vqmt": 61.0
-    },
-    "AMAT": {
-      "apka": 95.2,
-      "vqmt": 90.0
-    },
-    "AMCR": {
-      "apka": 33.2,
-      "vqmt": 63.0
-    },
-    "AMD": {
-      "apka": 0.8,
-      "vqmt": 96.4
-    },
-    "AME": {
-      "apka": 33.2,
-      "vqmt": 64.3
-    },
-    "AMGN": {
-      "apka": 33.2,
-      "vqmt": 82.6
-    },
-    "AMP": {
-      "apka": 63.4,
-      "vqmt": 47.3
-    },
-    "AMT": {
-      "apka": 63.4,
-      "vqmt": 37.1
-    },
-    "AMZN": {
-      "apka": 10.2,
-      "vqmt": 40.6
-    },
-    "ANET": {
-      "apka": 12.4,
-      "vqmt": 82.1
-    },
-    "AON": {
-      "apka": 33.2,
-      "vqmt": 23.2
-    },
-    "AOS": {
-      "apka": 72.7,
-      "vqmt": 37.5
-    },
-    "APA": {
-      "apka": 33.2,
+      "apka": 26.0,
       "vqmt": 96.8
     },
+    "ABT": {
+      "apka": 39.9,
+      "vqmt": 19.2
+    },
+    "ACGL": {
+      "apka": 62.4,
+      "vqmt": 63.5
+    },
+    "ACN": {
+      "apka": 6.0,
+      "vqmt": 33.7
+    },
+    "ADBE": {
+      "apka": 58.8,
+      "vqmt": 24.4
+    },
+    "ADI": {
+      "apka": 1.2,
+      "vqmt": 89.1
+    },
+    "ADM": {
+      "apka": 74.6,
+      "vqmt": 89.6
+    },
+    "ADP": {
+      "apka": 44.9,
+      "vqmt": 53.1
+    },
+    "ADSK": {
+      "apka": 18.5,
+      "vqmt": 23.1
+    },
+    "AEE": {
+      "apka": 41.7,
+      "vqmt": 44.6
+    },
+    "AEP": {
+      "apka": 20.0,
+      "vqmt": 43.4
+    },
+    "AES": {
+      "apka": 49.1,
+      "vqmt": 64.3
+    },
+    "AFL": {
+      "apka": 53.1,
+      "vqmt": 47.1
+    },
+    "AIG": {
+      "apka": 65.3,
+      "vqmt": 50.6
+    },
+    "AIZ": {
+      "apka": 39.7,
+      "vqmt": 85.1
+    },
+    "AJG": {
+      "apka": 26.5,
+      "vqmt": 51.2
+    },
+    "AKAM": {
+      "apka": 12.2,
+      "vqmt": 24.7
+    },
+    "ALB": {
+      "apka": 85.0,
+      "vqmt": 19.6
+    },
+    "ALGN": {
+      "apka": 47.4,
+      "vqmt": 43.6
+    },
+    "ALL": {
+      "apka": 44.6,
+      "vqmt": 82.1
+    },
+    "ALLE": {
+      "apka": 23.0,
+      "vqmt": 61.9
+    },
+    "AMAT": {
+      "apka": 91.8,
+      "vqmt": 86.6
+    },
+    "AMCR": {
+      "apka": 56.3,
+      "vqmt": 64.2
+    },
+    "AMD": {
+      "apka": 0.2,
+      "vqmt": 96.7
+    },
+    "AME": {
+      "apka": 30.7,
+      "vqmt": 57.4
+    },
+    "AMGN": {
+      "apka": 10.5,
+      "vqmt": 86.7
+    },
+    "AMP": {
+      "apka": 64.3,
+      "vqmt": 46.4
+    },
+    "AMT": {
+      "apka": 61.3,
+      "vqmt": 40.8
+    },
+    "AMZN": {
+      "apka": 77.0,
+      "vqmt": 49.3
+    },
+    "ANET": {
+      "apka": 54.8,
+      "vqmt": 89.2
+    },
+    "AON": {
+      "apka": 61.4,
+      "vqmt": 25.4
+    },
+    "AOS": {
+      "apka": 82.3,
+      "vqmt": 39.3
+    },
+    "APA": {
+      "apka": 44.4,
+      "vqmt": 96.0
+    },
     "APD": {
-      "apka": 33.2,
-      "vqmt": 59.4
+      "apka": 68.4,
+      "vqmt": 61.2
     },
     "APH": {
-      "apka": 33.2,
-      "vqmt": 65.5
+      "apka": 75.6,
+      "vqmt": 58.7
     },
     "APO": {
-      "apka": 33.2,
-      "vqmt": 10.1
+      "apka": 66.1,
+      "vqmt": 12.9
     },
     "APP": {
-      "apka": 5.4,
-      "vqmt": 17.1
+      "apka": 5.3,
+      "vqmt": 18.6
     },
     "APTV": {
-      "apka": 33.2,
-      "vqmt": 14.8
+      "apka": 37.7,
+      "vqmt": 16.9
     },
     "ARE": {
-      "apka": 70.4,
-      "vqmt": 10.3
+      "apka": 84.6,
+      "vqmt": 20.6
     },
     "ARES": {
-      "apka": 33.2,
-      "vqmt": 12.1
+      "apka": 47.7,
+      "vqmt": 11.9
     },
     "ATO": {
-      "apka": 63.4,
-      "vqmt": 32.0
-    },
-    "AVGO": {
-      "apka": 69.9,
+      "apka": 49.7,
       "vqmt": 31.5
     },
+    "AVGO": {
+      "apka": 85.6,
+      "vqmt": 29.7
+    },
     "AVY": {
-      "apka": 33.2,
+      "apka": 59.4,
       "vqmt": 50.7
     },
     "AWK": {
-      "apka": 72.7,
-      "vqmt": 48.8
+      "apka": 40.9,
+      "vqmt": 50.2
     },
     "AXON": {
-      "apka": 8.1,
-      "vqmt": 8.3
-    },
-    "AXP": {
-      "apka": 63.4,
-      "vqmt": 19.6
-    },
-    "AZO": {
-      "apka": 13.9,
-      "vqmt": 17.9
-    },
-    "BA": {
-      "apka": 8.1,
-      "vqmt": 13.6
-    },
-    "BAC": {
-      "apka": 79.6,
-      "vqmt": 28.7
-    },
-    "BALL": {
-      "apka": 33.2,
-      "vqmt": 70.8
-    },
-    "BAX": {
-      "apka": 63.4,
-      "vqmt": 83.4
-    },
-    "BBY": {
-      "apka": 33.2,
-      "vqmt": 86.1
-    },
-    "BDX": {
-      "apka": 33.2,
-      "vqmt": 73.8
-    },
-    "BEN": {
-      "apka": 33.2,
-      "vqmt": 89.4
-    },
-    "BG": {
-      "apka": 79.6,
-      "vqmt": 75.8
-    },
-    "BIIB": {
-      "apka": 97.8,
-      "vqmt": 70.6
-    },
-    "BKNG": {
-      "apka": 63.4,
-      "vqmt": 35.3
-    },
-    "BKR": {
-      "apka": 33.2,
-      "vqmt": 44.6
-    },
-    "BLDR": {
-      "apka": 33.2,
-      "vqmt": 18.7
-    },
-    "BLK": {
-      "apka": 1.5,
-      "vqmt": 46.4
-    },
-    "BMY": {
-      "apka": 33.2,
-      "vqmt": 74.1
-    },
-    "BR": {
-      "apka": 63.4,
-      "vqmt": 13.3
-    },
-    "BRO": {
-      "apka": 72.7,
-      "vqmt": 18.6
-    },
-    "BSX": {
-      "apka": 33.2,
-      "vqmt": 3.6
-    },
-    "BX": {
-      "apka": 33.2,
-      "vqmt": 12.3
-    },
-    "BXP": {
-      "apka": 33.2,
-      "vqmt": 18.1
-    },
-    "C": {
-      "apka": 33.2,
-      "vqmt": 60.9
-    },
-    "CAG": {
-      "apka": 63.4,
-      "vqmt": 37.0
-    },
-    "CAH": {
-      "apka": 79.6,
-      "vqmt": 90.2
-    },
-    "CARR": {
-      "apka": 63.4,
-      "vqmt": 8.0
-    },
-    "CAT": {
-      "apka": 69.7,
-      "vqmt": 48.9
-    },
-    "CB": {
-      "apka": 63.4,
-      "vqmt": 67.5
-    },
-    "CBOE": {
-      "apka": 33.2,
-      "vqmt": 79.9
-    },
-    "CBRE": {
-      "apka": 33.2,
-      "vqmt": 25.2
-    },
-    "CCI": {
-      "apka": 33.2,
-      "vqmt": 25.9
-    },
-    "CCL": {
-      "apka": 33.2,
-      "vqmt": 70.3
-    },
-    "CDNS": {
-      "apka": 33.2,
-      "vqmt": 32.8
-    },
-    "CDW": {
-      "apka": 33.2,
-      "vqmt": 51.9
-    },
-    "CEG": {
-      "apka": 55.6,
+      "apka": 7.0,
       "vqmt": 8.5
     },
-    "CF": {
-      "apka": 33.2,
-      "vqmt": 91.5
+    "AXP": {
+      "apka": 31.6,
+      "vqmt": 16.7
     },
-    "CFG": {
-      "apka": 71.5,
-      "vqmt": 62.0
+    "AZO": {
+      "apka": 23.2,
+      "vqmt": 18.7
     },
-    "CHD": {
-      "apka": 33.2,
-      "vqmt": 71.5
+    "BA": {
+      "apka": 16.2,
+      "vqmt": 14.3
     },
-    "CHRW": {
-      "apka": 5.4,
-      "vqmt": 31.0
+    "BAC": {
+      "apka": 87.0,
+      "vqmt": 29.0
     },
-    "CHTR": {
-      "apka": 5.4,
-      "vqmt": 4.1
+    "BALL": {
+      "apka": 47.1,
+      "vqmt": 78.6
     },
-    "CI": {
-      "apka": 87.2,
-      "vqmt": 83.9
+    "BAX": {
+      "apka": 65.1,
+      "vqmt": 87.9
     },
-    "CIEN": {
-      "apka": 13.4,
-      "vqmt": 87.4
+    "BBY": {
+      "apka": 25.9,
+      "vqmt": 92.7
     },
-    "CINF": {
-      "apka": 63.4,
-      "vqmt": 54.4
+    "BDX": {
+      "apka": 21.2,
+      "vqmt": 81.9
     },
-    "CL": {
-      "apka": 63.4,
-      "vqmt": 73.6
+    "BEN": {
+      "apka": 24.4,
+      "vqmt": 91.0
     },
-    "CLX": {
-      "apka": 33.2,
-      "vqmt": 16.9
+    "BG": {
+      "apka": 49.9,
+      "vqmt": 76.0
     },
-    "CMCSA": {
-      "apka": 89.7,
+    "BIIB": {
+      "apka": 11.7,
+      "vqmt": 75.8
+    },
+    "BKNG": {
+      "apka": 52.6,
+      "vqmt": 41.8
+    },
+    "BKR": {
+      "apka": 62.1,
+      "vqmt": 32.3
+    },
+    "BLDR": {
+      "apka": 49.2,
+      "vqmt": 23.7
+    },
+    "BLK": {
+      "apka": 5.0,
       "vqmt": 46.8
     },
+    "BMY": {
+      "apka": 32.7,
+      "vqmt": 72.0
+    },
+    "BR": {
+      "apka": 11.0,
+      "vqmt": 11.4
+    },
+    "BRO": {
+      "apka": 46.9,
+      "vqmt": 21.7
+    },
+    "BSX": {
+      "apka": 91.3,
+      "vqmt": 5.0
+    },
+    "BX": {
+      "apka": 60.8,
+      "vqmt": 11.3
+    },
+    "BXP": {
+      "apka": 68.9,
+      "vqmt": 22.6
+    },
+    "C": {
+      "apka": 11.5,
+      "vqmt": 57.7
+    },
+    "CAG": {
+      "apka": 48.7,
+      "vqmt": 42.8
+    },
+    "CAH": {
+      "apka": 42.1,
+      "vqmt": 93.4
+    },
+    "CARR": {
+      "apka": 70.6,
+      "vqmt": 6.1
+    },
+    "CAT": {
+      "apka": 1.7,
+      "vqmt": 35.8
+    },
+    "CB": {
+      "apka": 29.9,
+      "vqmt": 69.5
+    },
+    "CBOE": {
+      "apka": 20.5,
+      "vqmt": 81.1
+    },
+    "CBRE": {
+      "apka": 67.9,
+      "vqmt": 25.5
+    },
+    "CCI": {
+      "apka": 42.7,
+      "vqmt": 33.5
+    },
+    "CCL": {
+      "apka": 41.6,
+      "vqmt": 78.9
+    },
+    "CDNS": {
+      "apka": 39.6,
+      "vqmt": 26.0
+    },
+    "CDW": {
+      "apka": 43.7,
+      "vqmt": 66.7
+    },
+    "CEG": {
+      "apka": 11.4,
+      "vqmt": 8.0
+    },
+    "CF": {
+      "apka": 42.2,
+      "vqmt": 88.7
+    },
+    "CFG": {
+      "apka": 51.4,
+      "vqmt": 61.7
+    },
+    "CHD": {
+      "apka": 34.1,
+      "vqmt": 74.0
+    },
+    "CHRW": {
+      "apka": 55.3,
+      "vqmt": 30.2
+    },
+    "CHTR": {
+      "apka": 45.9,
+      "vqmt": 5.3
+    },
+    "CI": {
+      "apka": 14.7,
+      "vqmt": 86.9
+    },
+    "CIEN": {
+      "apka": 36.9,
+      "vqmt": 84.9
+    },
+    "CINF": {
+      "apka": 45.4,
+      "vqmt": 58.9
+    },
+    "CL": {
+      "apka": 47.9,
+      "vqmt": 77.6
+    },
+    "CLX": {
+      "apka": 46.2,
+      "vqmt": 21.1
+    },
+    "CMCSA": {
+      "apka": 60.6,
+      "vqmt": 48.9
+    },
     "CME": {
-      "apka": 33.2,
-      "vqmt": 41.0
+      "apka": 17.2,
+      "vqmt": 43.8
     },
     "CMG": {
-      "apka": 33.2,
-      "vqmt": 34.3
+      "apka": 46.1,
+      "vqmt": 40.1
     },
     "CMI": {
-      "apka": 8.1,
-      "vqmt": 45.1
+      "apka": 17.7,
+      "vqmt": 34.0
     },
     "CMS": {
-      "apka": 33.2,
-      "vqmt": 26.5
+      "apka": 52.4,
+      "vqmt": 26.9
     },
     "CNC": {
-      "apka": 79.6,
+      "apka": 35.1,
       "vqmt": 98.7
     },
     "CNP": {
-      "apka": 33.2,
-      "vqmt": 49.6
+      "apka": 21.4,
+      "vqmt": 40.3
     },
     "COF": {
-      "apka": 87.2,
-      "vqmt": 34.8
+      "apka": 57.3,
+      "vqmt": 28.7
     },
     "COIN": {
-      "apka": 95.2,
-      "vqmt": 6.6
+      "apka": 94.8,
+      "vqmt": 8.3
     },
     "COO": {
-      "apka": 87.2,
-      "vqmt": 27.0
+      "apka": 79.5,
+      "vqmt": 28.2
     },
     "COP": {
-      "apka": 33.2,
-      "vqmt": 95.0
+      "apka": 28.7,
+      "vqmt": 93.2
     },
     "COR": {
-      "apka": 33.2,
-      "vqmt": 65.7
+      "apka": 28.9,
+      "vqmt": 73.6
     },
     "COST": {
-      "apka": 6.0,
-      "vqmt": 52.1
+      "apka": 3.8,
+      "vqmt": 54.2
     },
     "CPAY": {
-      "apka": 33.2,
-      "vqmt": 73.3
+      "apka": 9.8,
+      "vqmt": 76.6
     },
     "CPB": {
-      "apka": 33.2,
-      "vqmt": 14.4
+      "apka": 71.1,
+      "vqmt": 16.1
     },
     "CPRT": {
-      "apka": 87.2,
-      "vqmt": 17.2
+      "apka": 80.8,
+      "vqmt": 17.9
     },
     "CPT": {
-      "apka": 33.2,
-      "vqmt": 94.9
+      "apka": 78.1,
+      "vqmt": 95.7
     },
     "CRH": {
-      "apka": 33.2,
-      "vqmt": 20.2
+      "apka": 60.3,
+      "vqmt": 20.1
     },
     "CRL": {
-      "apka": 69.4,
-      "vqmt": 97.5
+      "apka": 6.3,
+      "vqmt": 96.5
     },
     "CRM": {
-      "apka": 95.2,
-      "vqmt": 33.7
+      "apka": 84.3,
+      "vqmt": 27.7
     },
     "CRWD": {
-      "apka": 96.5,
-      "vqmt": 88.6
+      "apka": 56.8,
+      "vqmt": 89.7
     },
     "CSCO": {
-      "apka": 57.3,
-      "vqmt": 77.9
+      "apka": 16.0,
+      "vqmt": 76.8
     },
     "CSGP": {
-      "apka": 33.2,
-      "vqmt": 3.5
+      "apka": 18.0,
+      "vqmt": 4.6
     },
     "CSX": {
-      "apka": 33.2,
-      "vqmt": 84.7
+      "apka": 23.5,
+      "vqmt": 86.2
     },
     "CTAS": {
-      "apka": 63.4,
-      "vqmt": 69.5
+      "apka": 36.7,
+      "vqmt": 72.3
     },
     "CTSH": {
-      "apka": 33.2,
-      "vqmt": 28.0
+      "apka": 73.0,
+      "vqmt": 26.2
     },
     "CTVA": {
-      "apka": 87.2,
-      "vqmt": 88.2
+      "apka": 92.5,
+      "vqmt": 90.0
     },
     "CVNA": {
-      "apka": 33.2,
-      "vqmt": 29.5
+      "apka": 29.4,
+      "vqmt": 33.8
     },
     "CVS": {
-      "apka": 63.4,
-      "vqmt": 91.9
+      "apka": 22.4,
+      "vqmt": 83.4
     },
     "CVX": {
-      "apka": 33.2,
-      "vqmt": 94.0
+      "apka": 20.2,
+      "vqmt": 92.2
     },
     "D": {
-      "apka": 33.2,
-      "vqmt": 50.1
+      "apka": 24.0,
+      "vqmt": 57.5
     },
     "DAL": {
-      "apka": 79.6,
-      "vqmt": 80.6
+      "apka": 53.8,
+      "vqmt": 84.2
     },
     "DASH": {
-      "apka": 33.2,
-      "vqmt": 22.1
+      "apka": 13.2,
+      "vqmt": 24.9
     },
     "DD": {
-      "apka": 33.2,
-      "vqmt": 70.1
+      "apka": 34.2,
+      "vqmt": 67.8
     },
     "DDOG": {
-      "apka": 70.9,
-      "vqmt": 79.8
+      "apka": 19.0,
+      "vqmt": 60.7
     },
     "DE": {
-      "apka": 33.2,
-      "vqmt": 79.3
+      "apka": 7.3,
+      "vqmt": 82.4
     },
     "DECK": {
-      "apka": 79.6,
-      "vqmt": 52.6
+      "apka": 88.5,
+      "vqmt": 55.2
     },
     "DELL": {
-      "apka": 11.4,
+      "apka": 3.2,
       "vqmt": 98.5
     },
     "DG": {
-      "apka": 79.6,
-      "vqmt": 74.5
+      "apka": 52.3,
+      "vqmt": 80.3
     },
     "DGX": {
-      "apka": 33.2,
-      "vqmt": 76.9
+      "apka": 17.0,
+      "vqmt": 84.1
     },
     "DHI": {
-      "apka": 33.2,
-      "vqmt": 37.8
+      "apka": 73.5,
+      "vqmt": 38.8
     },
     "DHR": {
-      "apka": 63.4,
-      "vqmt": 33.3
+      "apka": 61.9,
+      "vqmt": 32.5
     },
     "DIS": {
-      "apka": 33.2,
-      "vqmt": 49.9
+      "apka": 50.9,
+      "vqmt": 52.4
     },
     "DLR": {
-      "apka": 79.6,
-      "vqmt": 49.3
+      "apka": 59.8,
+      "vqmt": 46.1
     },
     "DLTR": {
-      "apka": 55.8,
-      "vqmt": 66.3
+      "apka": 46.7,
+      "vqmt": 72.1
     },
     "DOC": {
-      "apka": 33.2,
-      "vqmt": 42.3
+      "apka": 40.6,
+      "vqmt": 55.9
     },
     "DOV": {
-      "apka": 33.2,
-      "vqmt": 55.7
+      "apka": 15.5,
+      "vqmt": 51.6
     },
     "DOW": {
-      "apka": 79.6,
-      "vqmt": 95.5
+      "apka": 58.4,
+      "vqmt": 95.0
     },
     "DPZ": {
-      "apka": 5.4,
-      "vqmt": 29.9
+      "apka": 27.2,
+      "vqmt": 32.0
     },
     "DRI": {
-      "apka": 33.2,
-      "vqmt": 68.3
+      "apka": 26.4,
+      "vqmt": 71.6
     },
     "DTE": {
-      "apka": 33.2,
-      "vqmt": 37.6
+      "apka": 38.4,
+      "vqmt": 36.3
     },
     "DUK": {
-      "apka": 33.2,
-      "vqmt": 43.1
+      "apka": 50.3,
+      "vqmt": 44.9
     },
     "DVA": {
-      "apka": 79.6,
-      "vqmt": 93.7
+      "apka": 55.6,
+      "vqmt": 94.5
     },
     "DVN": {
-      "apka": 33.2,
-      "vqmt": 76.8
+      "apka": 74.8,
+      "vqmt": 63.2
     },
     "DXCM": {
-      "apka": 52.8,
-      "vqmt": 75.1
+      "apka": 68.8,
+      "vqmt": 83.1
     },
     "EBAY": {
-      "apka": 87.2,
-      "vqmt": 83.7
+      "apka": 87.8,
+      "vqmt": 90.9
     },
     "ECL": {
-      "apka": 33.2,
-      "vqmt": 47.8
+      "apka": 45.6,
+      "vqmt": 57.0
     },
     "ED": {
-      "apka": 63.4,
-      "vqmt": 64.7
+      "apka": 51.1,
+      "vqmt": 69.2
     },
     "EFX": {
-      "apka": 63.4,
-      "vqmt": 21.4
+      "apka": 17.9,
+      "vqmt": 21.9
     },
     "EG": {
-      "apka": 33.2,
-      "vqmt": 80.8
+      "apka": 20.7,
+      "vqmt": 83.7
     },
     "EIX": {
-      "apka": 33.2,
-      "vqmt": 53.4
+      "apka": 75.1,
+      "vqmt": 53.9
     },
     "EL": {
-      "apka": 33.2,
-      "vqmt": 44.3
+      "apka": 23.7,
+      "vqmt": 46.9
     },
     "ELV": {
-      "apka": 1.5,
-      "vqmt": 89.2
+      "apka": 9.3,
+      "vqmt": 91.7
     },
     "EME": {
-      "apka": 2.8,
-      "vqmt": 67.0
+      "apka": 26.9,
+      "vqmt": 50.9
     },
     "EMR": {
-      "apka": 33.2,
+      "apka": 38.1,
       "vqmt": 66.2
     },
     "EOG": {
-      "apka": 33.2,
-      "vqmt": 93.2
+      "apka": 24.2,
+      "vqmt": 87.4
     },
     "EPAM": {
-      "apka": 93.5,
-      "vqmt": 17.4
+      "apka": 78.6,
+      "vqmt": 15.1
     },
     "EQIX": {
-      "apka": 3.4,
-      "vqmt": 74.3
+      "apka": 7.8,
+      "vqmt": 82.6
     },
     "EQT": {
-      "apka": 33.2,
-      "vqmt": 24.4
+      "apka": 81.3,
+      "vqmt": 15.9
     },
     "ERIE": {
-      "apka": 33.2,
-      "vqmt": 39.6
+      "apka": 34.6,
+      "vqmt": 42.3
     },
     "ES": {
-      "apka": 33.2,
-      "vqmt": 40.1
+      "apka": 56.6,
+      "vqmt": 40.5
     },
     "ESS": {
-      "apka": 63.4,
-      "vqmt": 30.2
+      "apka": 64.8,
+      "vqmt": 33.0
     },
     "ETN": {
-      "apka": 55.4,
-      "vqmt": 56.7
+      "apka": 33.7,
+      "vqmt": 37.8
     },
     "ETR": {
-      "apka": 33.2,
-      "vqmt": 53.1
+      "apka": 27.9,
+      "vqmt": 56.1
     },
     "EVRG": {
-      "apka": 33.2,
-      "vqmt": 52.4
+      "apka": 31.2,
+      "vqmt": 52.1
     },
     "EW": {
-      "apka": 33.2,
-      "vqmt": 47.6
+      "apka": 50.1,
+      "vqmt": 54.6
     },
     "EXC": {
-      "apka": 63.4,
-      "vqmt": 41.6
+      "apka": 72.8,
+      "vqmt": 44.1
     },
     "EXE": {
-      "apka": 33.2,
-      "vqmt": 22.9
+      "apka": 73.3,
+      "vqmt": 17.4
     },
     "EXPD": {
-      "apka": 33.2,
-      "vqmt": 91.7
+      "apka": 37.4,
+      "vqmt": 87.6
     },
     "EXPE": {
-      "apka": 79.6,
-      "vqmt": 60.0
+      "apka": 40.7,
+      "vqmt": 73.0
     },
     "EXR": {
-      "apka": 72.7,
-      "vqmt": 55.4
+      "apka": 73.1,
+      "vqmt": 60.5
     },
     "F": {
-      "apka": 70.4,
-      "vqmt": 75.6
+      "apka": 80.0,
+      "vqmt": 75.0
     },
     "FANG": {
-      "apka": 33.2,
-      "vqmt": 73.5
+      "apka": 54.9,
+      "vqmt": 62.9
     },
     "FAST": {
-      "apka": 63.4,
+      "apka": 49.6,
       "vqmt": 84.4
     },
     "FCX": {
-      "apka": 93.9,
-      "vqmt": 84.9
+      "apka": 86.8,
+      "vqmt": 85.2
     },
     "FDS": {
       "apka": 33.2,
-      "vqmt": 62.4
+      "vqmt": 66.5
     },
     "FDX": {
-      "apka": 33.2,
-      "vqmt": 91.2
+      "apka": 18.9,
+      "vqmt": 93.0
     },
     "FE": {
-      "apka": 63.4,
-      "vqmt": 43.4
+      "apka": 72.3,
+      "vqmt": 42.0
     },
     "FFIV": {
-      "apka": 10.7,
-      "vqmt": 78.8
+      "apka": 3.3,
+      "vqmt": 76.1
     },
     "FICO": {
-      "apka": 87.2,
-      "vqmt": 6.5
+      "apka": 70.3,
+      "vqmt": 7.0
     },
     "FIS": {
-      "apka": 87.2,
-      "vqmt": 14.9
+      "apka": 91.2,
+      "vqmt": 7.8
     },
     "FISV": {
-      "apka": 87.2,
+      "apka": 81.0,
       "vqmt": 2.5
     },
     "FITB": {
-      "apka": 87.2,
-      "vqmt": 67.3
+      "apka": 54.3,
+      "vqmt": 65.3
     },
     "FIX": {
-      "apka": 6.2,
-      "vqmt": 85.6
+      "apka": 2.5,
+      "vqmt": 62.7
     },
     "FOX": {
-      "apka": 33.2,
-      "vqmt": 54.2
+      "apka": 58.9,
+      "vqmt": 55.6
     },
     "FOXA": {
-      "apka": 33.2,
-      "vqmt": 54.6
+      "apka": 55.9,
+      "vqmt": 57.2
     },
     "FRT": {
-      "apka": 33.2,
-      "vqmt": 56.2
+      "apka": 57.8,
+      "vqmt": 59.2
     },
     "FSLR": {
-      "apka": 79.6,
-      "vqmt": 21.1
+      "apka": 14.2,
+      "vqmt": 22.9
     },
     "FTNT": {
-      "apka": 10.7,
-      "vqmt": 93.0
+      "apka": 5.8,
+      "vqmt": 93.7
     },
     "FTV": {
-      "apka": 33.2,
-      "vqmt": 63.5
+      "apka": 23.4,
+      "vqmt": 65.8
     },
     "GD": {
-      "apka": 33.2,
-      "vqmt": 55.2
+      "apka": 14.5,
+      "vqmt": 48.4
     },
     "GDDY": {
-      "apka": 71.5,
-      "vqmt": 22.6
+      "apka": 55.8,
+      "vqmt": 22.7
     },
     "GE": {
-      "apka": 33.2,
-      "vqmt": 43.8
+      "apka": 38.2,
+      "vqmt": 45.8
     },
     "GEHC": {
-      "apka": 33.2,
-      "vqmt": 38.6
+      "apka": 50.4,
+      "vqmt": 38.0
     },
     "GEN": {
-      "apka": 91.8,
-      "vqmt": 52.2
+      "apka": 85.3,
+      "vqmt": 51.1
     },
     "GEV": {
-      "apka": 11.4,
-      "vqmt": 86.2
+      "apka": 4.8,
+      "vqmt": 75.3
     },
     "GILD": {
-      "apka": 33.2,
-      "vqmt": 82.9
+      "apka": 35.4,
+      "vqmt": 88.9
     },
     "GIS": {
-      "apka": 79.6,
-      "vqmt": 19.2
+      "apka": 35.6,
+      "vqmt": 19.9
     },
     "GL": {
-      "apka": 63.4,
-      "vqmt": 66.5
+      "apka": 70.8,
+      "vqmt": 70.3
     },
     "GLW": {
-      "apka": 55.1,
-      "vqmt": 86.6
+      "apka": 12.5,
+      "vqmt": 83.9
     },
     "GM": {
-      "apka": 56.8,
+      "apka": 69.4,
       "vqmt": 92.5
     },
     "GNRC": {
-      "apka": 2.8,
-      "vqmt": 74.0
+      "apka": 10.4,
+      "vqmt": 59.0
     },
     "GOOG": {
-      "apka": 4.7,
-      "vqmt": 20.4
+      "apka": 74.3,
+      "vqmt": 19.4
     },
     "GOOGL": {
-      "apka": 4.7,
-      "vqmt": 20.9
+      "apka": 89.1,
+      "vqmt": 19.7
     },
     "GPC": {
-      "apka": 33.2,
-      "vqmt": 48.6
+      "apka": 53.3,
+      "vqmt": 46.6
     },
     "GPN": {
-      "apka": 33.2,
-      "vqmt": 68.7
+      "apka": 37.2,
+      "vqmt": 63.8
     },
     "GRMN": {
-      "apka": 33.2,
-      "vqmt": 83.6
+      "apka": 27.5,
+      "vqmt": 90.4
     },
     "GS": {
-      "apka": 13.6,
-      "vqmt": 45.8
+      "apka": 6.2,
+      "vqmt": 44.3
     },
     "GWW": {
-      "apka": 33.2,
-      "vqmt": 92.4
+      "apka": 8.2,
+      "vqmt": 95.4
     },
     "HAL": {
-      "apka": 33.2,
-      "vqmt": 76.3
+      "apka": 71.0,
+      "vqmt": 69.8
     },
     "HAS": {
-      "apka": 63.4,
-      "vqmt": 94.4
+      "apka": 62.9,
+      "vqmt": 95.5
     },
     "HBAN": {
-      "apka": 87.2,
-      "vqmt": 31.7
+      "apka": 79.3,
+      "vqmt": 28.9
     },
     "HCA": {
-      "apka": 87.2,
-      "vqmt": 30.5
+      "apka": 35.9,
+      "vqmt": 45.3
     },
     "HD": {
-      "apka": 33.2,
-      "vqmt": 35.0
+      "apka": 65.4,
+      "vqmt": 39.0
     },
     "HIG": {
-      "apka": 63.4,
-      "vqmt": 47.4
+      "apka": 69.1,
+      "vqmt": 49.4
     },
     "HII": {
-      "apka": 33.2,
-      "vqmt": 53.9
+      "apka": 15.0,
+      "vqmt": 43.0
     },
     "HLT": {
-      "apka": 33.2,
-      "vqmt": 69.2
+      "apka": 40.1,
+      "vqmt": 74.1
     },
     "HON": {
-      "apka": 33.2,
-      "vqmt": 53.7
+      "apka": 67.3,
+      "vqmt": 55.7
     },
     "HPE": {
-      "apka": 92.0,
+      "apka": 95.0,
       "vqmt": 98.2
     },
     "HPQ": {
-      "apka": 33.2,
-      "vqmt": 61.5
+      "apka": 78.5,
+      "vqmt": 70.1
     },
     "HRL": {
-      "apka": 71.5,
-      "vqmt": 24.2
+      "apka": 84.5,
+      "vqmt": 31.7
     },
     "HSIC": {
-      "apka": 63.4,
-      "vqmt": 66.7
+      "apka": 61.1,
+      "vqmt": 73.1
     },
     "HST": {
-      "apka": 33.2,
-      "vqmt": 85.1
+      "apka": 21.0,
+      "vqmt": 85.7
     },
     "HSY": {
-      "apka": 63.4,
-      "vqmt": 32.5
+      "apka": 66.8,
+      "vqmt": 36.2
     },
     "HUBB": {
-      "apka": 8.1,
-      "vqmt": 41.1
+      "apka": 80.5,
+      "vqmt": 34.7
     },
     "HUM": {
-      "apka": 33.2,
+      "apka": 9.0,
       "vqmt": 98.3
     },
     "HWM": {
-      "apka": 4.2,
-      "vqmt": 56.6
+      "apka": 59.1,
+      "vqmt": 50.1
     },
     "IBKR": {
-      "apka": 79.6,
-      "vqmt": 57.0
+      "apka": 60.1,
+      "vqmt": 54.7
     },
     "IBM": {
-      "apka": 8.1,
-      "vqmt": 14.3
+      "apka": 34.7,
+      "vqmt": 13.4
     },
     "ICE": {
-      "apka": 33.2,
-      "vqmt": 39.8
+      "apka": 52.1,
+      "vqmt": 39.1
     },
     "IDXX": {
-      "apka": 56.1,
-      "vqmt": 43.9
+      "apka": 12.7,
+      "vqmt": 49.9
     },
     "IEX": {
-      "apka": 33.2,
-      "vqmt": 75.3
+      "apka": 24.9,
+      "vqmt": 70.6
     },
     "IFF": {
-      "apka": 33.2,
-      "vqmt": 71.8
+      "apka": 72.5,
+      "vqmt": 68.0
     },
     "INCY": {
-      "apka": 79.6,
-      "vqmt": 9.6
+      "apka": 71.6,
+      "vqmt": 13.6
     },
     "INTC": {
-      "apka": 73.8,
-      "vqmt": 77.6
+      "apka": 85.5,
+      "vqmt": 71.5
     },
     "INTU": {
-      "apka": 11.9,
-      "vqmt": 5.3
+      "apka": 2.7,
+      "vqmt": 5.6
     },
     "INVH": {
-      "apka": 33.2,
-      "vqmt": 26.4
+      "apka": 65.9,
+      "vqmt": 29.9
     },
     "IP": {
-      "apka": 79.6,
-      "vqmt": 19.7
-    },
-    "IQV": {
-      "apka": 63.4,
-      "vqmt": 53.6
-    },
-    "IR": {
-      "apka": 33.2,
-      "vqmt": 51.7
-    },
-    "IRM": {
-      "apka": 63.4,
-      "vqmt": 74.8
-    },
-    "ISRG": {
-      "apka": 79.6,
-      "vqmt": 12.6
-    },
-    "IT": {
-      "apka": 79.6,
+      "apka": 85.1,
       "vqmt": 15.3
     },
+    "IQV": {
+      "apka": 21.9,
+      "vqmt": 51.4
+    },
+    "IR": {
+      "apka": 59.3,
+      "vqmt": 48.1
+    },
+    "IRM": {
+      "apka": 48.1,
+      "vqmt": 77.3
+    },
+    "ISRG": {
+      "apka": 19.7,
+      "vqmt": 14.4
+    },
+    "IT": {
+      "apka": 71.5,
+      "vqmt": 13.8
+    },
     "ITW": {
-      "apka": 33.2,
-      "vqmt": 64.0
+      "apka": 39.4,
+      "vqmt": 64.7
     },
     "IVZ": {
-      "apka": 33.2,
-      "vqmt": 65.8
+      "apka": 43.4,
+      "vqmt": 70.5
     },
     "J": {
-      "apka": 63.4,
-      "vqmt": 65.0
+      "apka": 61.8,
+      "vqmt": 60.4
     },
     "JBHT": {
-      "apka": 9.9,
-      "vqmt": 65.2
+      "apka": 43.6,
+      "vqmt": 66.0
     },
     "JBL": {
-      "apka": 8.1,
-      "vqmt": 81.4
+      "apka": 86.0,
+      "vqmt": 74.5
     },
     "JCI": {
-      "apka": 33.2,
-      "vqmt": 71.6
+      "apka": 76.5,
+      "vqmt": 65.2
     },
     "JKHY": {
-      "apka": 33.2,
-      "vqmt": 36.5
+      "apka": 78.8,
+      "vqmt": 45.9
     },
     "JNJ": {
-      "apka": 79.6,
-      "vqmt": 60.2
+      "apka": 79.1,
+      "vqmt": 66.3
     },
     "JPM": {
-      "apka": 93.2,
-      "vqmt": 41.8
+      "apka": 89.3,
+      "vqmt": 44.4
     },
     "KDP": {
-      "apka": 79.6,
-      "vqmt": 68.5
+      "apka": 84.1,
+      "vqmt": 73.5
     },
     "KEY": {
-      "apka": 87.2,
-      "vqmt": 59.2
+      "apka": 66.9,
+      "vqmt": 56.7
     },
     "KEYS": {
-      "apka": 8.1,
-      "vqmt": 89.7
+      "apka": 24.7,
+      "vqmt": 79.8
     },
     "KHC": {
-      "apka": 63.4,
-      "vqmt": 46.6
+      "apka": 72.6,
+      "vqmt": 48.3
     },
     "KIM": {
-      "apka": 79.6,
-      "vqmt": 63.8
+      "apka": 54.4,
+      "vqmt": 68.2
     },
     "KKR": {
-      "apka": 33.2,
-      "vqmt": 9.0
+      "apka": 19.9,
+      "vqmt": 9.3
     },
     "KLAC": {
-      "apka": 84.5,
-      "vqmt": 87.6
+      "apka": 86.1,
+      "vqmt": 82.9
     },
     "KMB": {
-      "apka": 63.4,
-      "vqmt": 71.1
+      "apka": 25.5,
+      "vqmt": 74.8
     },
     "KMI": {
-      "apka": 33.2,
-      "vqmt": 61.4
+      "apka": 30.2,
+      "vqmt": 52.6
     },
     "KO": {
-      "apka": 79.6,
+      "apka": 77.1,
       "vqmt": 77.8
     },
     "KR": {
-      "apka": 79.6,
-      "vqmt": 72.1
+      "apka": 57.1,
+      "vqmt": 73.8
     },
     "L": {
-      "apka": 63.4,
-      "vqmt": 48.1
+      "apka": 66.4,
+      "vqmt": 47.6
     },
     "LDOS": {
-      "apka": 63.4,
-      "vqmt": 21.6
+      "apka": 15.2,
+      "vqmt": 20.9
     },
     "LEN": {
-      "apka": 87.2,
-      "vqmt": 9.1
+      "apka": 26.2,
+      "vqmt": 10.1
     },
     "LH": {
-      "apka": 33.2,
-      "vqmt": 73.1
+      "apka": 15.7,
+      "vqmt": 80.4
     },
     "LHX": {
-      "apka": 33.2,
-      "vqmt": 38.5
+      "apka": 33.4,
+      "vqmt": 26.4
     },
     "LII": {
-      "apka": 53.6,
-      "vqmt": 19.9
+      "apka": 88.3,
+      "vqmt": 18.2
     },
     "LIN": {
-      "apka": 79.6,
-      "vqmt": 63.3
-    },
-    "LLY": {
-      "apka": 12.0,
-      "vqmt": 78.1
-    },
-    "LMT": {
-      "apka": 33.2,
-      "vqmt": 88.1
-    },
-    "LNT": {
-      "apka": 33.2,
-      "vqmt": 42.6
-    },
-    "LOW": {
-      "apka": 33.2,
-      "vqmt": 24.5
-    },
-    "LRCX": {
-      "apka": 91.2,
-      "vqmt": 96.7
-    },
-    "LULU": {
-      "apka": 79.6,
-      "vqmt": 16.3
-    },
-    "LUV": {
-      "apka": 33.2,
-      "vqmt": 74.6
-    },
-    "LVS": {
-      "apka": 87.2,
-      "vqmt": 5.8
-    },
-    "LW": {
-      "apka": 63.4,
-      "vqmt": 27.9
-    },
-    "LYB": {
-      "apka": 87.2,
-      "vqmt": 95.4
-    },
-    "LYV": {
-      "apka": 33.2,
-      "vqmt": 84.1
-    },
-    "MA": {
-      "apka": 33.2,
-      "vqmt": 75.5
-    },
-    "MAA": {
-      "apka": 79.6,
-      "vqmt": 16.4
-    },
-    "MAR": {
-      "apka": 33.2,
-      "vqmt": 76.5
-    },
-    "MAS": {
-      "apka": 33.2,
-      "vqmt": 76.0
-    },
-    "MCD": {
-      "apka": 72.7,
-      "vqmt": 11.9
-    },
-    "MCHP": {
-      "apka": 92.7,
-      "vqmt": 78.9
-    },
-    "MCK": {
-      "apka": 1.5,
-      "vqmt": 88.4
-    },
-    "MCO": {
-      "apka": 63.4,
-      "vqmt": 47.1
-    },
-    "MDLZ": {
-      "apka": 33.2,
-      "vqmt": 60.4
-    },
-    "MDT": {
-      "apka": 92.5,
-      "vqmt": 39.1
-    },
-    "MET": {
-      "apka": 33.2,
-      "vqmt": 82.4
-    },
-    "META": {
-      "apka": 3.8,
-      "vqmt": 34.5
-    },
-    "MGM": {
-      "apka": 33.2,
-      "vqmt": 32.3
-    },
-    "MKC": {
-      "apka": 79.6,
-      "vqmt": 11.1
-    },
-    "MLM": {
-      "apka": 8.1,
-      "vqmt": 17.7
-    },
-    "MMM": {
-      "apka": 33.2,
-      "vqmt": 45.4
-    },
-    "MNST": {
-      "apka": 79.6,
-      "vqmt": 72.0
-    },
-    "MO": {
-      "apka": 63.4,
-      "vqmt": 86.4
-    },
-    "MOH": {
-      "apka": 33.2,
-      "vqmt": 97.0
-    },
-    "MPC": {
-      "apka": 74.3,
-      "vqmt": 99.5
-    },
-    "MPWR": {
-      "apka": 84.8,
-      "vqmt": 85.9
-    },
-    "MRK": {
-      "apka": 33.2,
-      "vqmt": 87.9
-    },
-    "MRNA": {
-      "apka": 93.7,
-      "vqmt": 36.2
-    },
-    "MRSH": {
-      "apka": 72.7,
-      "vqmt": 45.6
-    },
-    "MS": {
-      "apka": 93.2,
-      "vqmt": 43.6
-    },
-    "MSCI": {
-      "apka": 33.2,
-      "vqmt": 67.2
-    },
-    "MSFT": {
-      "apka": 0.8,
-      "vqmt": 51.4
-    },
-    "MSI": {
-      "apka": 33.2,
-      "vqmt": 69.0
-    },
-    "MTB": {
-      "apka": 63.4,
-      "vqmt": 57.5
-    },
-    "MTCH": {
-      "apka": 33.2,
-      "vqmt": 58.0
-    },
-    "MTD": {
-      "apka": 3.4,
-      "vqmt": 75.0
-    },
-    "MU": {
-      "apka": 1.0,
-      "vqmt": 99.8
-    },
-    "NCLH": {
-      "apka": 33.2,
-      "vqmt": 50.2
-    },
-    "NDAQ": {
-      "apka": 33.2,
-      "vqmt": 59.0
-    },
-    "NDSN": {
-      "apka": 9.9,
-      "vqmt": 80.3
-    },
-    "NEE": {
-      "apka": 33.2,
-      "vqmt": 29.4
-    },
-    "NEM": {
-      "apka": 63.4,
-      "vqmt": 68.2
-    },
-    "NFLX": {
-      "apka": 90.7,
-      "vqmt": 12.8
-    },
-    "NI": {
-      "apka": 33.2,
-      "vqmt": 35.7
-    },
-    "NKE": {
-      "apka": 90.0,
-      "vqmt": 8.8
-    },
-    "NOC": {
-      "apka": 8.1,
-      "vqmt": 39.5
-    },
-    "NOW": {
-      "apka": 95.2,
-      "vqmt": 6.1
-    },
-    "NRG": {
-      "apka": 33.2,
-      "vqmt": 16.7
-    },
-    "NSC": {
-      "apka": 33.2,
-      "vqmt": 55.6
-    },
-    "NTAP": {
-      "apka": 56.8,
-      "vqmt": 94.2
-    },
-    "NTRS": {
-      "apka": 63.4,
-      "vqmt": 69.3
-    },
-    "NUE": {
-      "apka": 33.2,
-      "vqmt": 96.0
-    },
-    "NVDA": {
-      "apka": 54.9,
-      "vqmt": 87.7
-    },
-    "NVR": {
-      "apka": 33.2,
-      "vqmt": 25.0
-    },
-    "NWS": {
-      "apka": 33.2,
-      "vqmt": 51.2
-    },
-    "NWSA": {
-      "apka": 63.4,
-      "vqmt": 58.7
-    },
-    "NXPI": {
-      "apka": 56.3,
-      "vqmt": 66.0
-    },
-    "O": {
-      "apka": 63.4,
-      "vqmt": 31.3
-    },
-    "ODFL": {
-      "apka": 12.8,
-      "vqmt": 76.6
-    },
-    "OKE": {
-      "apka": 33.2,
-      "vqmt": 77.1
-    },
-    "OMC": {
-      "apka": 33.2,
+      "apka": 48.9,
       "vqmt": 66.8
     },
-    "ON": {
-      "apka": 54.4,
-      "vqmt": 81.6
+    "LLY": {
+      "apka": 3.0,
+      "vqmt": 81.4
     },
-    "ORCL": {
-      "apka": 95.2,
-      "vqmt": 7.8
+    "LMT": {
+      "apka": 8.0,
+      "vqmt": 78.1
     },
-    "ORLY": {
-      "apka": 79.6,
-      "vqmt": 27.4
+    "LNT": {
+      "apka": 49.4,
+      "vqmt": 45.1
     },
-    "OTIS": {
-      "apka": 33.2,
-      "vqmt": 24.7
+    "LOW": {
+      "apka": 38.6,
+      "vqmt": 29.4
     },
-    "OXY": {
-      "apka": 33.2,
-      "vqmt": 90.9
+    "LRCX": {
+      "apka": 91.7,
+      "vqmt": 95.2
     },
-    "PANW": {
-      "apka": 0.5,
-      "vqmt": 89.9
+    "LULU": {
+      "apka": 62.8,
+      "vqmt": 17.2
     },
-    "PAYC": {
-      "apka": 79.6,
-      "vqmt": 90.4
+    "LUV": {
+      "apka": 47.2,
+      "vqmt": 81.8
     },
-    "PAYX": {
-      "apka": 63.4,
-      "vqmt": 40.8
+    "LVS": {
+      "apka": 100.0,
+      "vqmt": 7.1
     },
-    "PCAR": {
-      "apka": 33.2,
-      "vqmt": 35.5
+    "LW": {
+      "apka": 63.6,
+      "vqmt": 26.7
     },
-    "PCG": {
-      "apka": 33.2,
-      "vqmt": 23.4
+    "LYB": {
+      "apka": 77.6,
+      "vqmt": 94.2
     },
-    "PEG": {
-      "apka": 33.2,
-      "vqmt": 20.1
+    "LYV": {
+      "apka": 64.9,
+      "vqmt": 80.1
     },
-    "PEP": {
-      "apka": 79.6,
-      "vqmt": 32.2
+    "MA": {
+      "apka": 12.9,
+      "vqmt": 78.3
     },
-    "PFE": {
+    "MAA": {
+      "apka": 69.9,
+      "vqmt": 17.6
+    },
+    "MAR": {
+      "apka": 31.9,
+      "vqmt": 79.6
+    },
+    "MAS": {
+      "apka": 37.6,
+      "vqmt": 82.8
+    },
+    "MCD": {
+      "apka": 37.9,
+      "vqmt": 13.3
+    },
+    "MCHP": {
+      "apka": 90.7,
+      "vqmt": 60.0
+    },
+    "MCK": {
+      "apka": 7.2,
+      "vqmt": 94.4
+    },
+    "MCO": {
+      "apka": 71.3,
+      "vqmt": 51.7
+    },
+    "MDLZ": {
       "apka": 63.4,
       "vqmt": 64.8
     },
-    "PFG": {
-      "apka": 63.4,
-      "vqmt": 80.1
+    "MDT": {
+      "apka": 82.6,
+      "vqmt": 44.8
     },
-    "PG": {
-      "apka": 33.2,
+    "MET": {
+      "apka": 28.4,
+      "vqmt": 83.6
+    },
+    "META": {
+      "apka": 4.5,
+      "vqmt": 35.2
+    },
+    "MGM": {
+      "apka": 67.6,
+      "vqmt": 36.7
+    },
+    "MKC": {
+      "apka": 84.0,
+      "vqmt": 12.4
+    },
+    "MLM": {
+      "apka": 83.5,
+      "vqmt": 16.3
+    },
+    "MMM": {
+      "apka": 41.1,
       "vqmt": 54.9
     },
+    "MNST": {
+      "apka": 61.6,
+      "vqmt": 75.5
+    },
+    "MO": {
+      "apka": 24.5,
+      "vqmt": 88.4
+    },
+    "MOH": {
+      "apka": 20.4,
+      "vqmt": 97.8
+    },
+    "MPC": {
+      "apka": 29.2,
+      "vqmt": 99.5
+    },
+    "MPWR": {
+      "apka": 4.7,
+      "vqmt": 79.1
+    },
+    "MRK": {
+      "apka": 53.6,
+      "vqmt": 90.5
+    },
+    "MRNA": {
+      "apka": 78.3,
+      "vqmt": 36.5
+    },
+    "MRSH": {
+      "apka": 55.1,
+      "vqmt": 47.9
+    },
+    "MS": {
+      "apka": 76.0,
+      "vqmt": 43.3
+    },
+    "MSCI": {
+      "apka": 19.4,
+      "vqmt": 73.3
+    },
+    "MSFT": {
+      "apka": 1.0,
+      "vqmt": 61.0
+    },
+    "MSI": {
+      "apka": 6.8,
+      "vqmt": 71.0
+    },
+    "MTB": {
+      "apka": 39.2,
+      "vqmt": 53.4
+    },
+    "MTCH": {
+      "apka": 58.1,
+      "vqmt": 65.0
+    },
+    "MTD": {
+      "apka": 6.5,
+      "vqmt": 76.3
+    },
+    "MU": {
+      "apka": 0.8,
+      "vqmt": 99.8
+    },
+    "NCLH": {
+      "apka": 16.9,
+      "vqmt": 53.6
+    },
+    "NDAQ": {
+      "apka": 19.5,
+      "vqmt": 63.3
+    },
+    "NDSN": {
+      "apka": 10.0,
+      "vqmt": 82.3
+    },
+    "NEE": {
+      "apka": 31.4,
+      "vqmt": 33.2
+    },
+    "NEM": {
+      "apka": 20.9,
+      "vqmt": 79.3
+    },
+    "NFLX": {
+      "apka": 83.3,
+      "vqmt": 15.8
+    },
+    "NI": {
+      "apka": 48.4,
+      "vqmt": 36.8
+    },
+    "NKE": {
+      "apka": 93.0,
+      "vqmt": 10.0
+    },
+    "NOC": {
+      "apka": 34.9,
+      "vqmt": 30.0
+    },
+    "NOW": {
+      "apka": 93.8,
+      "vqmt": 6.0
+    },
+    "NRG": {
+      "apka": 82.8,
+      "vqmt": 10.4
+    },
+    "NSC": {
+      "apka": 10.9,
+      "vqmt": 52.7
+    },
+    "NTAP": {
+      "apka": 83.8,
+      "vqmt": 94.7
+    },
+    "NTRS": {
+      "apka": 42.9,
+      "vqmt": 71.8
+    },
+    "NUE": {
+      "apka": 16.7,
+      "vqmt": 96.4
+    },
+    "NVDA": {
+      "apka": 8.8,
+      "vqmt": 84.7
+    },
+    "NVR": {
+      "apka": 90.3,
+      "vqmt": 27.9
+    },
+    "NWS": {
+      "apka": 68.3,
+      "vqmt": 55.4
+    },
+    "NWSA": {
+      "apka": 68.6,
+      "vqmt": 62.4
+    },
+    "NXPI": {
+      "apka": 7.7,
+      "vqmt": 58.5
+    },
+    "O": {
+      "apka": 75.3,
+      "vqmt": 31.0
+    },
+    "ODFL": {
+      "apka": 18.7,
+      "vqmt": 69.3
+    },
+    "OKE": {
+      "apka": 62.6,
+      "vqmt": 68.7
+    },
+    "OMC": {
+      "apka": 41.4,
+      "vqmt": 74.6
+    },
+    "ON": {
+      "apka": 27.4,
+      "vqmt": 67.3
+    },
+    "ORCL": {
+      "apka": 92.8,
+      "vqmt": 6.6
+    },
+    "ORLY": {
+      "apka": 63.1,
+      "vqmt": 30.5
+    },
+    "OTIS": {
+      "apka": 17.4,
+      "vqmt": 28.4
+    },
+    "OXY": {
+      "apka": 64.1,
+      "vqmt": 84.6
+    },
+    "PANW": {
+      "apka": 0.3,
+      "vqmt": 90.7
+    },
+    "PAYC": {
+      "apka": 33.6,
+      "vqmt": 91.2
+    },
+    "PAYX": {
+      "apka": 66.3,
+      "vqmt": 39.5
+    },
+    "PCAR": {
+      "apka": 56.9,
+      "vqmt": 35.0
+    },
+    "PCG": {
+      "apka": 28.5,
+      "vqmt": 23.9
+    },
+    "PEG": {
+      "apka": 36.4,
+      "vqmt": 18.4
+    },
+    "PEP": {
+      "apka": 57.9,
+      "vqmt": 34.5
+    },
+    "PFE": {
+      "apka": 58.6,
+      "vqmt": 67.2
+    },
+    "PFG": {
+      "apka": 52.8,
+      "vqmt": 80.8
+    },
+    "PG": {
+      "apka": 22.7,
+      "vqmt": 56.9
+    },
     "PGR": {
-      "apka": 79.6,
-      "vqmt": 50.6
+      "apka": 86.5,
+      "vqmt": 52.2
     },
     "PH": {
-      "apka": 8.1,
-      "vqmt": 44.9
+      "apka": 15.9,
+      "vqmt": 35.3
     },
     "PHM": {
-      "apka": 79.6,
-      "vqmt": 48.3
+      "apka": 76.6,
+      "vqmt": 50.4
     },
     "PKG": {
-      "apka": 33.2,
-      "vqmt": 77.3
+      "apka": 59.9,
+      "vqmt": 75.1
     },
     "PLD": {
-      "apka": 33.2,
-      "vqmt": 31.2
+      "apka": 69.8,
+      "vqmt": 30.3
     },
     "PLTR": {
-      "apka": 1.2,
-      "vqmt": 57.2
+      "apka": 83.1,
+      "vqmt": 49.1
     },
     "PM": {
-      "apka": 79.6,
-      "vqmt": 81.8
+      "apka": 60.4,
+      "vqmt": 88.2
     },
     "PNC": {
-      "apka": 79.6,
-      "vqmt": 59.5
+      "apka": 43.2,
+      "vqmt": 58.2
     },
     "PNR": {
-      "apka": 33.2,
+      "apka": 87.3,
       "vqmt": 9.8
     },
     "PNW": {
-      "apka": 63.4,
-      "vqmt": 70.0
+      "apka": 35.7,
+      "vqmt": 67.5
     },
     "PODD": {
-      "apka": 87.2,
-      "vqmt": 7.0
+      "apka": 88.8,
+      "vqmt": 9.0
     },
     "POOL": {
-      "apka": 33.2,
-      "vqmt": 28.4
+      "apka": 13.0,
+      "vqmt": 31.2
     },
     "PPG": {
-      "apka": 33.2,
-      "vqmt": 67.8
+      "apka": 31.7,
+      "vqmt": 71.3
     },
     "PPL": {
-      "apka": 33.2,
-      "vqmt": 39.3
+      "apka": 63.9,
+      "vqmt": 37.5
     },
     "PRU": {
-      "apka": 33.2,
-      "vqmt": 64.2
+      "apka": 51.3,
+      "vqmt": 68.8
     },
     "PSA": {
-      "apka": 72.7,
-      "vqmt": 58.9
+      "apka": 74.5,
+      "vqmt": 60.9
     },
     "PSX": {
-      "apka": 33.2,
+      "apka": 11.9,
       "vqmt": 99.2
     },
     "PTC": {
-      "apka": 54.1,
-      "vqmt": 44.8
+      "apka": 35.2,
+      "vqmt": 41.5
     },
     "PWR": {
-      "apka": 12.2,
-      "vqmt": 84.6
+      "apka": 4.0,
+      "vqmt": 69.7
     },
     "PYPL": {
-      "apka": 33.2,
-      "vqmt": 30.3
+      "apka": 72.1,
+      "vqmt": 35.7
     },
     "QCOM": {
-      "apka": 91.7,
-      "vqmt": 28.5
+      "apka": 93.3,
+      "vqmt": 30.8
     },
     "RCL": {
-      "apka": 33.2,
-      "vqmt": 65.3
+      "apka": 56.1,
+      "vqmt": 72.6
     },
     "REG": {
-      "apka": 79.6,
-      "vqmt": 40.3
+      "apka": 76.1,
+      "vqmt": 41.3
     },
     "REGN": {
-      "apka": 74.8,
-      "vqmt": 80.4
+      "apka": 32.1,
+      "vqmt": 77.1
     },
     "RF": {
-      "apka": 87.2,
-      "vqmt": 49.4
+      "apka": 59.6,
+      "vqmt": 42.5
     },
     "RJF": {
-      "apka": 33.2,
-      "vqmt": 42.0
+      "apka": 76.3,
+      "vqmt": 42.6
     },
     "RL": {
-      "apka": 33.2,
-      "vqmt": 60.5
+      "apka": 32.2,
+      "vqmt": 64.0
     },
     "RMD": {
-      "apka": 79.6,
-      "vqmt": 31.8
+      "apka": 72.0,
+      "vqmt": 37.1
     },
     "ROK": {
-      "apka": 8.1,
-      "vqmt": 54.7
+      "apka": 26.7,
+      "vqmt": 48.6
     },
     "ROL": {
-      "apka": 63.4,
-      "vqmt": 10.9
+      "apka": 98.7,
+      "vqmt": 11.1
     },
     "ROP": {
-      "apka": 33.2,
-      "vqmt": 40.0
+      "apka": 13.5,
+      "vqmt": 42.1
     },
     "ROST": {
-      "apka": 87.2,
-      "vqmt": 82.3
+      "apka": 85.8,
+      "vqmt": 88.6
     },
     "RSG": {
-      "apka": 63.4,
-      "vqmt": 51.1
+      "apka": 32.9,
+      "vqmt": 47.8
     },
     "RTX": {
-      "apka": 33.2,
-      "vqmt": 59.7
+      "apka": 46.6,
+      "vqmt": 56.2
     },
     "RVTY": {
-      "apka": 63.4,
-      "vqmt": 86.9
-    },
-    "SBAC": {
-      "apka": 63.4,
-      "vqmt": 26.2
-    },
-    "SBUX": {
-      "apka": 33.2,
-      "vqmt": 61.9
-    },
-    "SCHW": {
-      "apka": 56.8,
-      "vqmt": 25.5
-    },
-    "SHW": {
-      "apka": 33.2,
-      "vqmt": 38.0
-    },
-    "SJM": {
-      "apka": 33.2,
-      "vqmt": 73.0
-    },
-    "SLB": {
-      "apka": 63.4,
-      "vqmt": 85.2
-    },
-    "SMCI": {
-      "apka": 95.2,
+      "apka": 31.1,
       "vqmt": 87.2
     },
+    "SBAC": {
+      "apka": 40.4,
+      "vqmt": 32.8
+    },
+    "SBUX": {
+      "apka": 28.0,
+      "vqmt": 65.5
+    },
+    "SCHW": {
+      "apka": 74.1,
+      "vqmt": 27.0
+    },
+    "SHW": {
+      "apka": 43.9,
+      "vqmt": 45.4
+    },
+    "SJM": {
+      "apka": 33.1,
+      "vqmt": 76.5
+    },
+    "SLB": {
+      "apka": 64.4,
+      "vqmt": 77.9
+    },
+    "SMCI": {
+      "apka": 97.3,
+      "vqmt": 79.4
+    },
     "SNA": {
-      "apka": 63.4,
-      "vqmt": 49.1
+      "apka": 21.7,
+      "vqmt": 47.4
     },
     "SNDK": {
-      "apka": 91.2,
+      "apka": 0.7,
       "vqmt": 100.0
     },
     "SNPS": {
-      "apka": 5.0,
-      "vqmt": 33.0
+      "apka": 34.4,
+      "vqmt": 27.4
     },
     "SO": {
-      "apka": 33.2,
-      "vqmt": 38.3
+      "apka": 38.9,
+      "vqmt": 37.6
     },
     "SOLV": {
-      "apka": 63.4,
-      "vqmt": 27.2
+      "apka": 68.1,
+      "vqmt": 32.7
     },
     "SPG": {
-      "apka": 33.2,
-      "vqmt": 58.4
+      "apka": 42.4,
+      "vqmt": 62.2
     },
     "SPGI": {
-      "apka": 33.2,
-      "vqmt": 26.7
-    },
-    "SRE": {
-      "apka": 33.2,
+      "apka": 29.5,
       "vqmt": 27.5
     },
+    "SRE": {
+      "apka": 53.4,
+      "vqmt": 23.4
+    },
     "STE": {
-      "apka": 33.2,
-      "vqmt": 21.2
+      "apka": 44.7,
+      "vqmt": 26.5
     },
     "STLD": {
-      "apka": 79.6,
-      "vqmt": 94.5
+      "apka": 66.6,
+      "vqmt": 92.0
     },
     "STT": {
-      "apka": 63.4,
-      "vqmt": 81.9
+      "apka": 67.1,
+      "vqmt": 85.4
     },
     "STX": {
-      "apka": 5.8,
+      "apka": 1.3,
       "vqmt": 99.3
     },
     "STZ": {
-      "apka": 33.2,
-      "vqmt": 43.0
+      "apka": 16.4,
+      "vqmt": 49.6
     },
     "SW": {
-      "apka": 79.6,
-      "vqmt": 80.9
+      "apka": 76.8,
+      "vqmt": 78.8
     },
     "SWK": {
-      "apka": 33.2,
-      "vqmt": 92.0
+      "apka": 41.2,
+      "vqmt": 95.9
     },
     "SWKS": {
-      "apka": 79.6,
-      "vqmt": 59.9
+      "apka": 87.6,
+      "vqmt": 54.1
     },
     "SYF": {
-      "apka": 87.2,
-      "vqmt": 28.2
+      "apka": 75.5,
+      "vqmt": 25.2
     },
     "SYK": {
-      "apka": 79.6,
-      "vqmt": 15.1
+      "apka": 50.8,
+      "vqmt": 20.4
     },
     "SYY": {
-      "apka": 33.2,
-      "vqmt": 58.2
+      "apka": 30.6,
+      "vqmt": 62.5
     },
     "T": {
-      "apka": 33.2,
-      "vqmt": 23.1
+      "apka": 32.4,
+      "vqmt": 23.2
     },
     "TAP": {
-      "apka": 63.4,
-      "vqmt": 27.7
+      "apka": 51.6,
+      "vqmt": 30.7
     },
     "TDG": {
-      "apka": 12.8,
-      "vqmt": 17.6
+      "apka": 28.2,
+      "vqmt": 16.4
     },
     "TDY": {
-      "apka": 8.1,
-      "vqmt": 72.3
+      "apka": 14.0,
+      "vqmt": 64.5
     },
     "TEL": {
-      "apka": 56.8,
-      "vqmt": 35.2
+      "apka": 65.6,
+      "vqmt": 33.3
     },
     "TER": {
-      "apka": 70.9,
-      "vqmt": 89.6
+      "apka": 13.7,
+      "vqmt": 80.6
     },
     "TFC": {
-      "apka": 79.6,
-      "vqmt": 41.3
+      "apka": 51.9,
+      "vqmt": 39.6
     },
     "TGT": {
-      "apka": 33.2,
-      "vqmt": 96.5
+      "apka": 21.5,
+      "vqmt": 97.5
     },
     "TJX": {
-      "apka": 79.6,
-      "vqmt": 30.8
+      "apka": 84.8,
+      "vqmt": 36.0
     },
     "TKO": {
-      "apka": 33.2,
-      "vqmt": 29.0
+      "apka": 30.1,
+      "vqmt": 31.8
     },
     "TMO": {
-      "apka": 63.4,
-      "vqmt": 56.9
+      "apka": 13.9,
+      "vqmt": 60.2
     },
     "TMUS": {
-      "apka": 33.2,
-      "vqmt": 14.1
+      "apka": 70.1,
+      "vqmt": 13.9
     },
     "TPL": {
-      "apka": 53.6,
-      "vqmt": 72.5
+      "apka": 8.3,
+      "vqmt": 47.3
     },
     "TPR": {
-      "apka": 33.2,
-      "vqmt": 62.2
+      "apka": 27.0,
+      "vqmt": 62.0
     },
     "TRGP": {
-      "apka": 8.1,
-      "vqmt": 93.4
+      "apka": 8.7,
+      "vqmt": 91.4
     },
     "TRMB": {
-      "apka": 63.4,
-      "vqmt": 12.4
+      "apka": 60.9,
+      "vqmt": 7.6
     },
     "TROW": {
-      "apka": 79.6,
-      "vqmt": 56.1
+      "apka": 51.8,
+      "vqmt": 58.0
     },
     "TRV": {
-      "apka": 63.4,
-      "vqmt": 81.1
+      "apka": 36.2,
+      "vqmt": 87.7
     },
     "TSCO": {
-      "apka": 33.2,
-      "vqmt": 11.8
+      "apka": 79.0,
+      "vqmt": 11.6
     },
     "TSLA": {
-      "apka": 2.0,
-      "vqmt": 15.4
-    },
-    "TSN": {
-      "apka": 33.2,
-      "vqmt": 28.9
-    },
-    "TT": {
-      "apka": 8.1,
-      "vqmt": 46.3
-    },
-    "TTWO": {
-      "apka": 4.3,
-      "vqmt": 7.5
-    },
-    "TXN": {
-      "apka": 92.3,
-      "vqmt": 97.2
-    },
-    "TXT": {
-      "apka": 33.2,
-      "vqmt": 55.9
-    },
-    "TYL": {
-      "apka": 33.2,
-      "vqmt": 16.1
-    },
-    "UAL": {
-      "apka": 79.6,
-      "vqmt": 63.2
-    },
-    "UBER": {
-      "apka": 79.6,
+      "apka": 36.1,
       "vqmt": 9.5
     },
+    "TSN": {
+      "apka": 43.1,
+      "vqmt": 35.5
+    },
+    "TT": {
+      "apka": 36.6,
+      "vqmt": 41.1
+    },
+    "TTWO": {
+      "apka": 79.8,
+      "vqmt": 8.6
+    },
+    "TXN": {
+      "apka": 45.2,
+      "vqmt": 97.0
+    },
+    "TXT": {
+      "apka": 33.9,
+      "vqmt": 49.8
+    },
+    "TYL": {
+      "apka": 25.0,
+      "vqmt": 17.1
+    },
+    "UAL": {
+      "apka": 58.3,
+      "vqmt": 67.0
+    },
+    "UBER": {
+      "apka": 81.6,
+      "vqmt": 9.6
+    },
     "UDR": {
-      "apka": 33.2,
-      "vqmt": 33.5
+      "apka": 56.4,
+      "vqmt": 38.5
     },
     "UHS": {
-      "apka": 87.2,
-      "vqmt": 15.9
+      "apka": 22.0,
+      "vqmt": 21.6
     },
     "ULTA": {
-      "apka": 33.2,
-      "vqmt": 62.9
+      "apka": 13.4,
+      "vqmt": 68.5
     },
     "UNH": {
-      "apka": 13.6,
-      "vqmt": 78.6
+      "apka": 1.5,
+      "vqmt": 74.3
     },
     "UNP": {
-      "apka": 33.2,
+      "apka": 22.9,
       "vqmt": 72.8
     },
     "UPS": {
-      "apka": 33.2,
-      "vqmt": 62.7
+      "apka": 18.4,
+      "vqmt": 63.0
     },
     "URI": {
-      "apka": 8.1,
-      "vqmt": 87.1
+      "apka": 5.5,
+      "vqmt": 81.3
     },
     "USB": {
-      "apka": 63.4,
-      "vqmt": 62.5
+      "apka": 57.4,
+      "vqmt": 61.4
     },
     "V": {
-      "apka": 53.9,
-      "vqmt": 78.3
+      "apka": 41.9,
+      "vqmt": 83.3
     },
     "VICI": {
-      "apka": 63.4,
-      "vqmt": 22.2
+      "apka": 48.2,
+      "vqmt": 23.5
     },
     "VLO": {
-      "apka": 14.0,
+      "apka": 18.2,
       "vqmt": 99.7
     },
     "VLTO": {
-      "apka": 33.2,
-      "vqmt": 55.1
+      "apka": 32.6,
+      "vqmt": 53.2
     },
     "VMC": {
-      "apka": 33.2,
-      "vqmt": 30.7
+      "apka": 46.4,
+      "vqmt": 34.2
     },
     "VRSK": {
-      "apka": 63.4,
-      "vqmt": 23.7
+      "apka": 44.1,
+      "vqmt": 24.2
     },
     "VRSN": {
-      "apka": 33.2,
-      "vqmt": 92.2
+      "apka": 12.0,
+      "vqmt": 93.5
     },
     "VRTX": {
-      "apka": 79.6,
-      "vqmt": 58.5
+      "apka": 64.6,
+      "vqmt": 53.7
     },
     "VST": {
-      "apka": 33.2,
-      "vqmt": 20.7
+      "apka": 54.6,
+      "vqmt": 14.1
     },
     "VTR": {
-      "apka": 63.4,
-      "vqmt": 35.8
+      "apka": 45.1,
+      "vqmt": 37.0
     },
     "VTRS": {
-      "apka": 63.4,
-      "vqmt": 91.4
+      "apka": 55.4,
+      "vqmt": 91.5
     },
     "VZ": {
-      "apka": 33.2,
-      "vqmt": 57.9
+      "apka": 37.1,
+      "vqmt": 59.7
     },
     "WAB": {
-      "apka": 33.2,
-      "vqmt": 78.4
+      "apka": 30.4,
+      "vqmt": 75.6
     },
     "WAT": {
-      "apka": 12.8,
-      "vqmt": 45.3
+      "apka": 5.7,
+      "vqmt": 45.6
     },
     "WDAY": {
-      "apka": 87.2,
-      "vqmt": 21.9
+      "apka": 67.4,
+      "vqmt": 21.2
     },
     "WDC": {
-      "apka": 11.4,
+      "apka": 8.5,
       "vqmt": 99.0
     },
     "WEC": {
-      "apka": 72.7,
-      "vqmt": 39.0
+      "apka": 69.3,
+      "vqmt": 39.8
     },
     "WELL": {
-      "apka": 79.6,
-      "vqmt": 50.4
+      "apka": 42.6,
+      "vqmt": 56.4
     },
     "WFC": {
-      "apka": 63.4,
-      "vqmt": 32.7
+      "apka": 73.6,
+      "vqmt": 29.5
     },
     "WM": {
-      "apka": 33.2,
-      "vqmt": 44.4
+      "apka": 40.2,
+      "vqmt": 43.1
     },
     "WMB": {
-      "apka": 33.2,
-      "vqmt": 57.7
+      "apka": 62.3,
+      "vqmt": 40.6
     },
     "WMT": {
-      "apka": 89.7,
-      "vqmt": 52.7
+      "apka": 78.0,
+      "vqmt": 52.9
     },
     "WRB": {
-      "apka": 63.4,
-      "vqmt": 40.5
+      "apka": 77.3,
+      "vqmt": 43.9
     },
     "WSM": {
-      "apka": 6.3,
-      "vqmt": 89.1
+      "apka": 2.8,
+      "vqmt": 94.0
     },
     "WST": {
-      "apka": 1.8,
-      "vqmt": 92.7
+      "apka": 9.7,
+      "vqmt": 90.2
     },
     "WTW": {
-      "apka": 33.2,
-      "vqmt": 36.0
+      "apka": 30.9,
+      "vqmt": 37.3
     },
     "WY": {
-      "apka": 33.2,
-      "vqmt": 26.9
+      "apka": 50.6,
+      "vqmt": 32.2
     },
     "WYNN": {
-      "apka": 63.4,
-      "vqmt": 6.0
+      "apka": 79.6,
+      "vqmt": 6.8
     },
     "XEL": {
-      "apka": 33.2,
-      "vqmt": 34.7
+      "apka": 52.9,
+      "vqmt": 34.8
     },
     "XOM": {
-      "apka": 33.2,
-      "vqmt": 95.2
+      "apka": 29.7,
+      "vqmt": 92.4
     },
     "XYL": {
-      "apka": 33.2,
-      "vqmt": 11.3
+      "apka": 73.8,
+      "vqmt": 10.8
     },
     "XYZ": {
-      "apka": 33.2,
-      "vqmt": 69.8
+      "apka": 22.5,
+      "vqmt": 87.1
     },
     "YUM": {
-      "apka": 33.2,
-      "vqmt": 82.8
+      "apka": 53.9,
+      "vqmt": 85.9
     },
     "ZBH": {
-      "apka": 33.2,
-      "vqmt": 38.8
+      "apka": 25.2,
+      "vqmt": 57.9
     },
     "ZBRA": {
-      "apka": 53.6,
-      "vqmt": 71.3
+      "apka": 11.2,
+      "vqmt": 70.0
     },
     "ZTS": {
-      "apka": 79.6,
-      "vqmt": 13.8
+      "apka": 63.8,
+      "vqmt": 15.4
     },
     "ARM": {
-      "apka": 94.2,
-      "vqmt": 90.5
+      "apka": 91.5,
+      "vqmt": 85.6
     },
     "MRVL": {
-      "apka": 4.7,
-      "vqmt": 93.5
+      "apka": 6.7,
+      "vqmt": 89.9
     },
     "TSM": {
-      "apka": 13.2,
-      "vqmt": 83.1
+      "apka": 10.7,
+      "vqmt": 80.9
     },
     "ASML": {
-      "apka": 74.6,
-      "vqmt": 85.7
+      "apka": 1.8,
+      "vqmt": 79.9
     },
     "CRDO": {
-      "apka": 95.2,
-      "vqmt": 19.4
+      "apka": 98.2,
+      "vqmt": 14.6
     },
     "ALAB": {
-      "apka": 92.2,
-      "vqmt": 96.2
+      "apka": 82.5,
+      "vqmt": 94.9
     },
     "COHR": {
-      "apka": 3.7,
-      "vqmt": 60.7
+      "apka": 2.3,
+      "vqmt": 56.6
     },
     "LITE": {
-      "apka": 52.4,
+      "apka": 19.2,
       "vqmt": 97.3
     },
     "AAOI": {
-      "apka": 96.3,
-      "vqmt": 97.7
+      "apka": 99.7,
+      "vqmt": 97.2
     },
     "FN": {
-      "apka": 2.3,
-      "vqmt": 16.6
+      "apka": 77.8,
+      "vqmt": 14.8
     },
     "MTSI": {
-      "apka": 8.1,
-      "vqmt": 83.3
+      "apka": 29.0,
+      "vqmt": 81.6
     },
     "RMBS": {
-      "apka": 33.2,
-      "vqmt": 30.0
+      "apka": 80.3,
+      "vqmt": 24.0
     },
     "SITM": {
-      "apka": 2.8,
-      "vqmt": 81.3
+      "apka": 9.2,
+      "vqmt": 59.9
     },
     "ONTO": {
-      "apka": 2.8,
-      "vqmt": 69.7
+      "apka": 7.5,
+      "vqmt": 54.4
     },
     "NVMI": {
-      "apka": 8.1,
-      "vqmt": 33.8
-    },
-    "CAMT": {
-      "apka": 8.1,
-      "vqmt": 41.5
-    },
-    "AMKR": {
-      "apka": 33.2,
-      "vqmt": 44.1
-    },
-    "ENTG": {
-      "apka": 10.7,
-      "vqmt": 93.9
-    },
-    "FORM": {
-      "apka": 63.4,
-      "vqmt": 95.7
-    },
-    "AEHR": {
-      "apka": 33.2,
-      "vqmt": 98.0
-    },
-    "CLS": {
-      "apka": 90.2,
+      "apka": 88.1,
       "vqmt": 25.7
     },
-    "VRT": {
-      "apka": 69.7,
-      "vqmt": 76.1
+    "CAMT": {
+      "apka": 83.0,
+      "vqmt": 22.2
     },
-    "CRWV": {
-      "apka": 94.5,
-      "vqmt": 7.1
+    "AMKR": {
+      "apka": 90.2,
+      "vqmt": 29.2
     },
-    "NBIS": {
-      "apka": 91.2,
+    "ENTG": {
+      "apka": 45.7,
       "vqmt": 92.9
     },
+    "FORM": {
+      "apka": 91.0,
+      "vqmt": 93.9
+    },
+    "AEHR": {
+      "apka": 95.2,
+      "vqmt": 97.7
+    },
+    "CLS": {
+      "apka": 94.3,
+      "vqmt": 18.9
+    },
+    "VRT": {
+      "apka": 82.0,
+      "vqmt": 59.4
+    },
+    "CRWV": {
+      "apka": 94.2,
+      "vqmt": 5.5
+    },
+    "NBIS": {
+      "apka": 0.5,
+      "vqmt": 88.1
+    },
     "APLD": {
-      "apka": 97.2,
-      "vqmt": 3.8
+      "apka": 95.8,
+      "vqmt": 3.0
     },
     "IREN": {
-      "apka": 99.5,
-      "vqmt": 4.5
+      "apka": 99.8,
+      "vqmt": 2.8
     },
     "CIFR": {
-      "apka": 99.7,
-      "vqmt": 2.7
-    },
-    "WULF": {
-      "apka": 54.4,
-      "vqmt": 63.7
-    },
-    "CORZ": {
-      "apka": 63.4,
-      "vqmt": 86.7
-    },
-    "SNOW": {
-      "apka": 2.3,
-      "vqmt": 26.0
-    },
-    "NET": {
-      "apka": 0.2,
-      "vqmt": 71.0
-    },
-    "MDB": {
-      "apka": 70.4,
-      "vqmt": 13.4
-    },
-    "ZS": {
-      "apka": 53.1,
-      "vqmt": 13.1
-    },
-    "OKTA": {
-      "apka": 55.9,
-      "vqmt": 97.8
-    },
-    "S": {
-      "apka": 53.3,
-      "vqmt": 61.2
-    },
-    "HUBS": {
-      "apka": 87.2,
-      "vqmt": 8.1
-    },
-    "TEAM": {
-      "apka": 87.2,
-      "vqmt": 68.0
-    },
-    "SHOP": {
-      "apka": 90.7,
-      "vqmt": 34.2
-    },
-    "TTD": {
-      "apka": 33.2,
+      "apka": 98.0,
       "vqmt": 2.2
     },
+    "WULF": {
+      "apka": 96.0,
+      "vqmt": 59.5
+    },
+    "CORZ": {
+      "apka": 89.8,
+      "vqmt": 76.9
+    },
+    "SNOW": {
+      "apka": 4.3,
+      "vqmt": 22.4
+    },
+    "NET": {
+      "apka": 4.2,
+      "vqmt": 65.7
+    },
+    "MDB": {
+      "apka": 54.1,
+      "vqmt": 10.3
+    },
+    "ZS": {
+      "apka": 5.2,
+      "vqmt": 12.3
+    },
+    "OKTA": {
+      "apka": 3.7,
+      "vqmt": 98.0
+    },
+    "S": {
+      "apka": 83.6,
+      "vqmt": 61.5
+    },
+    "HUBS": {
+      "apka": 71.8,
+      "vqmt": 7.3
+    },
+    "TEAM": {
+      "apka": 38.7,
+      "vqmt": 67.7
+    },
+    "SHOP": {
+      "apka": 81.1,
+      "vqmt": 38.1
+    },
+    "TTD": {
+      "apka": 96.8,
+      "vqmt": 2.3
+    },
     "RDDT": {
-      "apka": 96.1,
-      "vqmt": 9.3
+      "apka": 89.6,
+      "vqmt": 11.8
     },
     "IOT": {
-      "apka": 33.2,
-      "vqmt": 42.8
+      "apka": 65.8,
+      "vqmt": 41.6
     },
     "PATH": {
-      "apka": 70.4,
-      "vqmt": 24.9
+      "apka": 81.5,
+      "vqmt": 27.2
     },
     "AI": {
-      "apka": 52.8,
-      "vqmt": 7.6
+      "apka": 95.7,
+      "vqmt": 6.5
     },
     "SOUN": {
-      "apka": 98.5,
-      "vqmt": 3.2
+      "apka": 89.5,
+      "vqmt": 3.8
     },
     "BBAI": {
-      "apka": 97.2,
+      "apka": 96.3,
       "vqmt": 1.0
     },
     "TEM": {
-      "apka": 33.2,
-      "vqmt": 34.0
+      "apka": 12.4,
+      "vqmt": 28.0
     },
     "GTLB": {
-      "apka": 33.2,
-      "vqmt": 42.5
+      "apka": 88.0,
+      "vqmt": 63.7
     },
     "ESTC": {
-      "apka": 87.2,
-      "vqmt": 56.4
+      "apka": 77.5,
+      "vqmt": 48.8
     },
     "TWLO": {
-      "apka": 73.6,
-      "vqmt": 90.7
+      "apka": 23.9,
+      "vqmt": 91.9
     },
     "DUOL": {
-      "apka": 33.2,
-      "vqmt": 10.6
+      "apka": 14.9,
+      "vqmt": 19.1
     },
     "RBLX": {
-      "apka": 33.2,
-      "vqmt": 22.4
+      "apka": 81.8,
+      "vqmt": 28.5
     },
     "U": {
-      "apka": 84.6,
-      "vqmt": 18.2
+      "apka": 80.1,
+      "vqmt": 21.4
     },
     "FIG": {
-      "apka": 79.6,
-      "vqmt": 3.3
+      "apka": 92.0,
+      "vqmt": 3.6
     },
     "DOCN": {
-      "apka": 8.1,
-      "vqmt": 88.7
+      "apka": 25.4,
+      "vqmt": 89.4
     },
     "BE": {
-      "apka": 11.4,
-      "vqmt": 95.9
+      "apka": 2.2,
+      "vqmt": 96.2
     },
     "OKLO": {
-      "apka": 97.2,
-      "vqmt": 0.7
+      "apka": 97.8,
+      "vqmt": 0.8
     },
     "SMR": {
-      "apka": 99.8,
+      "apka": 99.3,
       "vqmt": 0.5
     },
     "NNE": {
-      "apka": 98.1,
+      "apka": 96.7,
       "vqmt": 1.2
     },
     "LEU": {
-      "apka": 97.2,
-      "vqmt": 2.8
+      "apka": 96.5,
+      "vqmt": 3.2
     },
     "CCJ": {
-      "apka": 33.2,
-      "vqmt": 20.6
+      "apka": 90.0,
+      "vqmt": 16.6
     },
     "TLN": {
-      "apka": 8.1,
-      "vqmt": 21.7
+      "apka": 9.5,
+      "vqmt": 15.6
     },
     "FLNC": {
-      "apka": 97.2,
-      "vqmt": 2.3
+      "apka": 99.0,
+      "vqmt": 2.7
     },
     "EOSE": {
-      "apka": 100.0,
-      "vqmt": 14.6
+      "apka": 99.5,
+      "vqmt": 14.9
     },
     "NXT": {
-      "apka": 79.6,
-      "vqmt": 54.1
+      "apka": 48.6,
+      "vqmt": 70.8
     },
     "ENPH": {
-      "apka": 71.5,
-      "vqmt": 38.1
+      "apka": 92.2,
+      "vqmt": 40.0
     },
     "PLUG": {
-      "apka": 97.2,
-      "vqmt": 22.7
+      "apka": 95.5,
+      "vqmt": 20.7
     },
     "RKLB": {
-      "apka": 54.4,
-      "vqmt": 53.2
+      "apka": 15.4,
+      "vqmt": 34.3
     },
     "ASTS": {
-      "apka": 98.3,
-      "vqmt": 5.1
+      "apka": 99.2,
+      "vqmt": 4.0
     },
     "LUNR": {
-      "apka": 33.2,
-      "vqmt": 51.6
+      "apka": 93.2,
+      "vqmt": 31.3
     },
     "RDW": {
-      "apka": 33.2,
-      "vqmt": 84.2
+      "apka": 75.0,
+      "vqmt": 71.1
     },
     "PL": {
-      "apka": 97.2,
-      "vqmt": 36.7
+      "apka": 94.7,
+      "vqmt": 25.0
     },
     "KTOS": {
-      "apka": 94.3,
+      "apka": 86.3,
       "vqmt": 4.8
     },
     "AVAV": {
-      "apka": 33.2,
-      "vqmt": 4.3
+      "apka": 39.1,
+      "vqmt": 3.5
     },
     "JOBY": {
-      "apka": 95.8,
-      "vqmt": 0.8
+      "apka": 97.0,
+      "vqmt": 0.7
     },
     "ACHR": {
-      "apka": 33.2,
+      "apka": 92.7,
       "vqmt": 0.3
     },
     "IONQ": {
-      "apka": 99.2,
-      "vqmt": 23.5
+      "apka": 93.7,
+      "vqmt": 22.1
     },
     "RGTI": {
-      "apka": 99.2,
+      "apka": 95.3,
       "vqmt": 2.0
     },
     "QBTS": {
-      "apka": 99.2,
+      "apka": 97.2,
       "vqmt": 1.3
     },
     "QUBT": {
-      "apka": 98.7,
-      "vqmt": 4.6
+      "apka": 94.5,
+      "vqmt": 4.1
     },
     "SYM": {
-      "apka": 33.2,
-      "vqmt": 4.0
+      "apka": 90.5,
+      "vqmt": 3.3
     },
     "SERV": {
-      "apka": 92.8,
+      "apka": 98.5,
       "vqmt": 0.2
     },
     "MBLY": {
-      "apka": 33.2,
-      "vqmt": 25.4
+      "apka": 87.1,
+      "vqmt": 25.9
     },
     "HOOD": {
-      "apka": 90.3,
-      "vqmt": 8.6
+      "apka": 96.2,
+      "vqmt": 8.8
     },
     "SOFI": {
-      "apka": 93.2,
-      "vqmt": 5.5
+      "apka": 92.3,
+      "vqmt": 5.8
     },
     "AFRM": {
-      "apka": 33.2,
-      "vqmt": 68.8
+      "apka": 80.6,
+      "vqmt": 69.0
     },
     "UPST": {
-      "apka": 87.2,
-      "vqmt": 6.3
+      "apka": 86.6,
+      "vqmt": 7.5
     },
     "NU": {
-      "apka": 33.2,
-      "vqmt": 10.8
+      "apka": 70.5,
+      "vqmt": 12.1
     },
     "CRCL": {
-      "apka": 93.9,
-      "vqmt": 29.7
+      "apka": 93.5,
+      "vqmt": 18.1
     },
     "MSTR": {
-      "apka": 55.3,
+      "apka": 3.5,
       "vqmt": 98.8
     },
     "MARA": {
-      "apka": 52.8,
-      "vqmt": 72.6
+      "apka": 97.5,
+      "vqmt": 72.5
     },
     "RIOT": {
-      "apka": 74.0,
-      "vqmt": 15.6
+      "apka": 82.1,
+      "vqmt": 20.2
     },
     "CLSK": {
       "apka": 98.8,
-      "vqmt": 5.0
+      "vqmt": 4.3
     },
     "GLXY": {
-      "apka": 98.1,
-      "vqmt": 10.4
+      "apka": 98.3,
+      "vqmt": 6.3
     },
     "HIMS": {
-      "apka": 96.1,
-      "vqmt": 6.8
+      "apka": 97.7,
+      "vqmt": 8.1
     },
     "ALNY": {
-      "apka": 74.5,
-      "vqmt": 24.0
+      "apka": 22.2,
+      "vqmt": 24.5
     },
     "ARGX": {
-      "apka": 4.0,
-      "vqmt": 37.3
+      "apka": 2.0,
+      "vqmt": 38.6
     },
     "INSM": {
-      "apka": 11.0,
-      "vqmt": 1.7
-    },
-    "NTRA": {
-      "apka": 10.4,
-      "vqmt": 77.4
-    },
-    "MDGL": {
-      "apka": 2.8,
-      "vqmt": 11.4
-    },
-    "VKTX": {
-      "apka": 74.0,
-      "vqmt": 1.5
-    },
-    "CRSP": {
-      "apka": 33.2,
-      "vqmt": 5.6
-    },
-    "RXRX": {
-      "apka": 33.2,
+      "apka": 44.2,
       "vqmt": 1.8
     },
+    "NTRA": {
+      "apka": 16.5,
+      "vqmt": 78.4
+    },
+    "MDGL": {
+      "apka": 89.0,
+      "vqmt": 10.6
+    },
+    "VKTX": {
+      "apka": 63.3,
+      "vqmt": 1.7
+    },
+    "CRSP": {
+      "apka": 88.6,
+      "vqmt": 4.5
+    },
+    "RXRX": {
+      "apka": 94.0,
+      "vqmt": 1.5
+    },
     "MELI": {
-      "apka": 54.8,
-      "vqmt": 13.9
+      "apka": 10.2,
+      "vqmt": 13.1
     },
     "SE": {
-      "apka": 79.6,
-      "vqmt": 7.3
+      "apka": 90.8,
+      "vqmt": 9.1
     },
     "SPOT": {
-      "apka": 33.2,
-      "vqmt": 46.1
+      "apka": 17.5,
+      "vqmt": 55.1
     },
     "PDD": {
-      "apka": 33.2,
-      "vqmt": 12.9
+      "apka": 74.0,
+      "vqmt": 12.8
     },
     "BABA": {
-      "apka": 91.5,
-      "vqmt": 10.0
+      "apka": 69.6,
+      "vqmt": 10.9
     },
     "CPNG": {
-      "apka": 33.2,
-      "vqmt": 3.0
+      "apka": 75.8,
+      "vqmt": 5.1
     },
     "ONON": {
-      "apka": 79.6,
-      "vqmt": 19.1
+      "apka": 57.6,
+      "vqmt": 17.7
     },
     "CAVA": {
-      "apka": 33.2,
-      "vqmt": 49.8
+      "apka": 27.7,
+      "vqmt": 46.3
     },
     "CELH": {
-      "apka": 56.8,
-      "vqmt": 11.6
+      "apka": 14.4,
+      "vqmt": 12.6
     },
     "ELF": {
-      "apka": 33.2,
-      "vqmt": 79.6
+      "apka": 47.6,
+      "vqmt": 86.1
     },
     "BF-B": {
-      "vqmt": 33.2
+      "vqmt": 38.3
     },
     "BRK-B": {
-      "vqmt": 48.4
+      "vqmt": 51.9
     },
     "Q": {
-      "vqmt": 85.4
+      "vqmt": 86.4
     },
     "TECH": {
-      "vqmt": 46.9
+      "vqmt": 41.0
     }
   },
   "TW": {
@@ -3553,154 +3553,154 @@
   },
   "USETF": {
     "SPY": {
-      "apka": 8.0
+      "apka": 68.0
     },
     "QQQ": {
-      "apka": 19.0
+      "apka": 82.0
     },
     "IWM": {
-      "apka": 50.0
-    },
-    "UPRO": {
-      "apka": 95.0
-    },
-    "SPXU": {
-      "apka": 54.0
-    },
-    "TQQQ": {
-      "apka": 95.0
-    },
-    "SQQQ": {
-      "apka": 29.0
-    },
-    "SOXL": {
-      "apka": 78.0
-    },
-    "SOXS": {
-      "apka": 2.0
-    },
-    "TMF": {
-      "apka": 29.0
-    },
-    "TMV": {
-      "apka": 88.0
-    },
-    "TLT": {
-      "apka": 38.0
-    },
-    "USO": {
-      "apka": 90.0
-    },
-    "UNG": {
-      "apka": 12.0
-    },
-    "XLF": {
-      "apka": 36.0
-    },
-    "XLE": {
-      "apka": 52.0
-    },
-    "XLV": {
-      "apka": 16.0
-    },
-    "XBI": {
-      "apka": 4.0
-    },
-    "GLD": {
-      "apka": 14.0
-    },
-    "UUP": {
-      "apka": 6.0
-    },
-    "DFEN": {
-      "apka": 81.0
-    },
-    "TECL": {
-      "apka": 43.0
-    },
-    "DPST": {
-      "apka": 70.0
-    },
-    "NAIL": {
-      "apka": 32.0
-    },
-    "SCO": {
-      "apka": 58.0
-    },
-    "UCO": {
-      "apka": 81.0
-    },
-    "UGL": {
-      "apka": 63.0
-    },
-    "AGQ": {
-      "apka": 86.0
-    },
-    "INTW": {
-      "apka": 98.0
-    },
-    "ORCX": {
-      "apka": 46.0
-    },
-    "MSFU": {
-      "apka": 43.0
-    },
-    "NVDU": {
-      "apka": 63.0
-    },
-    "ARMG": {
-      "apka": 92.0
-    },
-    "GGLL": {
-      "apka": 84.0
-    },
-    "AMZU": {
-      "apka": 74.0
-    },
-    "BITX": {
-      "apka": 19.0
-    },
-    "MAGS": {
-      "apka": 56.0
-    },
-    "XLC": {
       "apka": 76.0
     },
-    "XLI": {
-      "apka": 34.0
+    "UPRO": {
+      "apka": 45.0
     },
-    "XHB": {
-      "apka": 10.0
+    "SPXU": {
+      "apka": 16.0
     },
-    "IGV": {
-      "apka": 26.0
+    "TQQQ": {
+      "apka": 98.0
     },
-    "IYW": {
-      "apka": 60.0
+    "SQQQ": {
+      "apka": 4.0
     },
-    "WEAT": {
-      "apka": 72.0
+    "SOXL": {
+      "apka": 94.0
     },
-    "CORN": {
+    "SOXS": {
+      "apka": 30.0
+    },
+    "TMF": {
+      "apka": 48.0
+    },
+    "TMV": {
+      "apka": 80.0
+    },
+    "TLT": {
+      "apka": 35.0
+    },
+    "USO": {
+      "apka": 85.0
+    },
+    "UNG": {
       "apka": 22.0
     },
-    "SOYB": {
+    "XLF": {
+      "apka": 68.0
+    },
+    "XLE": {
+      "apka": 39.0
+    },
+    "XLV": {
+      "apka": 28.0
+    },
+    "XBI": {
+      "apka": 26.0
+    },
+    "GLD": {
+      "apka": 18.0
+    },
+    "UUP": {
+      "apka": 20.0
+    },
+    "DFEN": {
+      "apka": 88.0
+    },
+    "TECL": {
+      "apka": 91.0
+    },
+    "DPST": {
+      "apka": 9.0
+    },
+    "NAIL": {
+      "apka": 42.0
+    },
+    "SCO": {
+      "apka": 2.0
+    },
+    "UCO": {
+      "apka": 57.0
+    },
+    "UGL": {
+      "apka": 78.0
+    },
+    "AGQ": {
+      "apka": 51.0
+    },
+    "INTW": {
+      "apka": 85.0
+    },
+    "ORCX": {
+      "apka": 61.0
+    },
+    "MSFU": {
+      "apka": 6.0
+    },
+    "NVDU": {
+      "apka": 9.0
+    },
+    "ARMG": {
       "apka": 24.0
     },
+    "GGLL": {
+      "apka": 51.0
+    },
+    "AMZU": {
+      "apka": 68.0
+    },
+    "BITX": {
+      "apka": 12.0
+    },
+    "MAGS": {
+      "apka": 96.0
+    },
+    "XLC": {
+      "apka": 57.0
+    },
+    "XLI": {
+      "apka": 54.0
+    },
+    "XHB": {
+      "apka": 61.0
+    },
+    "IGV": {
+      "apka": 45.0
+    },
+    "IYW": {
+      "apka": 91.0
+    },
+    "WEAT": {
+      "apka": 64.0
+    },
+    "CORN": {
+      "apka": 32.0
+    },
+    "SOYB": {
+      "apka": 35.0
+    },
     "BDRY": {
-      "apka": 40.0
+      "apka": 73.0
     },
     "SOXX": {
-      "apka": 66.0
+      "apka": 73.0
     },
     "CIBR": {
-      "apka": 48.0
+      "apka": 14.0
     },
     "MUU": {
       "apka": 100.0
     },
     "UDN": {
-      "apka": 68.0
+      "apka": 39.0
     }
   },
   "TWETF": {
