@@ -12042,7 +12042,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-08"
       ],
       "values": [
         1.0,
@@ -12063,13 +12064,14 @@
         0.982183,
         0.983108,
         0.980784,
-        0.963214
+        0.963214,
+        0.949918
       ],
       "metrics": {
-        "cagr": -31.26,
-        "sharpe": -6.428,
-        "max_dd": -3.68,
-        "total_return": -3.68,
+        "cagr": -40.18,
+        "sharpe": -7.55,
+        "max_dd": -5.01,
+        "total_return": -5.01,
         "years": 0.1
       }
     },
@@ -15055,27 +15057,6 @@
     },
     "holdings": [
       {
-        "symbol": "FLNC",
-        "shares": 877.0,
-        "weight": 4.72,
-        "price": 5.19,
-        "last_update": "2026-12-05 06:46:18"
-      },
-      {
-        "symbol": "SERV",
-        "shares": 1584.0,
-        "weight": 4.12,
-        "price": 2.54,
-        "last_update": "2026-12-01 06:36:05"
-      },
-      {
-        "symbol": "ASTS",
-        "shares": 133.0,
-        "weight": 3.99,
-        "price": 29.55,
-        "last_update": "2026-12-02 06:43:08"
-      },
-      {
         "symbol": "EOSE",
         "shares": 2029.0,
         "weight": 3.7,
@@ -15090,17 +15071,24 @@
         "last_update": "2026-12-03 06:42:00"
       },
       {
-        "symbol": "SMR",
-        "shares": 1164.0,
-        "weight": 4.64,
-        "price": 3.91,
-        "last_update": "2026-12-04 06:41:50"
+        "symbol": "LVS",
+        "shares": 376.0,
+        "weight": 14.49,
+        "price": 36.64,
+        "last_update": "2026-12-08 06:38:19"
+      },
+      {
+        "symbol": "ROL",
+        "shares": 460.0,
+        "weight": 18.24,
+        "price": 37.64,
+        "last_update": "2026-12-08 06:38:19"
       }
     ],
     "meta": {
       "high_water_mark": 100000.0,
-      "current_equity": 96321.445125103,
-      "cash": 73675.18497133255,
+      "current_equity": 94991.79495346546,
+      "cash": 58014.39528417587,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794177768.258954,
       "market_regime": "REVERSION",
@@ -15108,8 +15096,8 @@
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
-      "last_rebalance_date": "2026-11-24",
-      "last_update": "2026-12-05 06:46:18.023570"
+      "last_rebalance_date": "2026-12-08",
+      "last_update": "2026-12-08 06:38:19.302934"
     }
   },
   "TW": {
@@ -41751,9 +41739,11 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-08"
       ],
       "values": [
+        1.0,
         1.0,
         1.0,
         1.0,
@@ -44800,8 +44790,8 @@
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
-      "last_rebalance_date": "2026-11-24",
-      "last_update": "2026-12-05 05:39:42.600099"
+      "last_rebalance_date": "2026-12-08",
+      "last_update": "2026-12-08 05:38:33.233949"
     }
   },
   "TWETF": {
