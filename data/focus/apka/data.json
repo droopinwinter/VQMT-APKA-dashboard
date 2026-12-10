@@ -12057,7 +12057,8 @@
         "2026-12-05",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "values": [
         1.0,
@@ -12081,13 +12082,14 @@
         0.963214,
         0.949918,
         0.952619,
-        0.953232
+        0.953232,
+        0.942452
       ],
       "metrics": {
-        "cagr": -38.06,
-        "sharpe": -6.497,
-        "max_dd": -5.01,
-        "total_return": -4.68,
+        "cagr": -44.72,
+        "sharpe": -7.408,
+        "max_dd": -5.75,
+        "total_return": -5.75,
         "years": 0.1
       }
     },
@@ -15076,13 +15078,6 @@
     },
     "holdings": [
       {
-        "symbol": "EOSE",
-        "shares": 2029.0,
-        "weight": 3.7,
-        "price": 1.79,
-        "last_update": "2026-12-02 06:43:08"
-      },
-      {
         "symbol": "IREN",
         "shares": 202.0,
         "weight": 3.34,
@@ -15098,23 +15093,16 @@
       },
       {
         "symbol": "ROL",
-        "shares": 432.0,
-        "weight": 16.94,
-        "price": 37.37,
-        "last_update": "2026-12-10 05:55:20"
-      },
-      {
-        "symbol": "AAOI",
-        "shares": 90.0,
-        "weight": 3.33,
-        "price": 35.22,
-        "last_update": "2026-12-09 06:40:23"
+        "shares": 403.0,
+        "weight": 15.61,
+        "price": 36.46,
+        "last_update": "2026-12-11 05:57:19"
       }
     ],
     "meta": {
       "high_water_mark": 100000.0,
-      "current_equity": 95323.22494363783,
-      "cash": 55519.60539007187,
+      "current_equity": 94245.20974898338,
+      "cash": 62529.09022307396,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794177768.258954,
       "market_regime": "REVERSION",
@@ -15123,7 +15111,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-12-08",
-      "last_update": "2026-12-10 05:55:20.098233"
+      "last_update": "2026-12-11 05:57:19.788355"
     }
   },
   "TW": {
@@ -41801,9 +41789,11 @@
         "2026-12-05",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "values": [
+        1.0,
         1.0,
         1.0,
         1.0,
@@ -44857,7 +44847,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-12-08",
-      "last_update": "2026-12-10 05:35:47.007175"
+      "last_update": "2026-12-11 05:36:10.551412"
     }
   },
   "TWETF": {
