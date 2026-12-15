@@ -12072,7 +12072,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         1.0,
@@ -12099,13 +12100,14 @@
         0.953232,
         0.942452,
         0.945911,
-        0.946868
+        0.946868,
+        0.93731
       ],
       "metrics": {
-        "cagr": -42.07,
-        "sharpe": -6.318,
-        "max_dd": -5.75,
-        "total_return": -5.31,
+        "cagr": -47.66,
+        "sharpe": -7.074,
+        "max_dd": -6.27,
+        "total_return": -6.27,
         "years": 0.1
       }
     },
@@ -15095,35 +15097,30 @@
       "2026-12-11": "AST SpaceMobile(衛星直連手機)(2%), Credo(高速連接晶片)(2%), Cipher Mining(算力轉AI)(2%), 應用光電(光模組)(2%), Eos Energy(鋅電池儲能)(2%), IREN(AI雲/算力)(2%)",
       "2026-12-14": "AST SpaceMobile(衛星直連手機)(2%), Credo(高速連接晶片)(2%), Cipher Mining(算力轉AI)(2%), 應用光電(光模組)(2%), Eos Energy(鋅電池儲能)(2%), IREN(AI雲/算力)(2%)"
     },
-    "holdings": [
-      {
-        "symbol": "LVS",
-        "shares": 393.0,
-        "weight": 15.71,
-        "price": 37.85,
-        "last_update": "2026-12-12 05:56:11"
-      },
-      {
-        "symbol": "ROL",
-        "shares": 412.0,
-        "weight": 16.43,
-        "price": 37.79,
-        "last_update": "2026-12-15 05:56:21"
-      }
-    ],
+    "holdings": [],
+    "cleared": {
+      "date": "2026-12-16",
+      "reasons": [
+        "Market_Filter"
+      ],
+      "sold": [
+        "ROL 羅林斯(害蟲控制)",
+        "LVS 拉斯維加斯金沙集團(酒店)"
+      ]
+    },
     "meta": {
       "high_water_mark": 100000.0,
-      "current_equity": 94686.78038764,
-      "cash": 64360.15031027794,
+      "current_equity": 93731.04925894736,
+      "cash": 93731.04925894736,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794177768.258954,
-      "market_regime": "REVERSION",
+      "market_regime": "BEAR",
       "hard_kill_state": false,
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-12-08",
-      "last_update": "2026-12-15 05:56:21.629005"
+      "last_update": "2026-12-16 05:58:09.063330"
     }
   },
   "TW": {
@@ -41837,9 +41834,11 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
+        1.0,
         1.0,
         1.0,
         1.0,
@@ -44899,7 +44898,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-12-08",
-      "last_update": "2026-12-15 05:35:47.204074"
+      "last_update": "2026-12-16 05:36:37.035660"
     }
   },
   "TWETF": {
