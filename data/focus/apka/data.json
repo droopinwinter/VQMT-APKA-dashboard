@@ -12092,7 +12092,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-22"
       ],
       "values": [
         1.0,
@@ -12123,11 +12124,12 @@
         0.93731,
         0.93731,
         0.93731,
+        0.93731,
         0.93731
       ],
       "metrics": {
-        "cagr": -45.46,
-        "sharpe": -6.626,
+        "cagr": -43.05,
+        "sharpe": -6.495,
         "max_dd": -6.27,
         "total_return": -6.27,
         "years": 0.1
@@ -15123,30 +15125,63 @@
       "2026-12-17": "應用光電(光模組)(0%), Eos Energy(鋅電池儲能)(0%), D-Wave(量子退火)(0%), Fluence(儲能系統)(0%), AST SpaceMobile(衛星直連手機)(0%), NuScale(小型模組化核電)(0%)",
       "2026-12-18": "應用光電(光模組)(0%), Eos Energy(鋅電池儲能)(0%), D-Wave(量子退火)(0%), Fluence(儲能系統)(0%), AST SpaceMobile(衛星直連手機)(0%), NuScale(小型模組化核電)(0%)"
     },
-    "holdings": [],
-    "cleared": {
-      "date": "2026-12-16",
-      "reasons": [
-        "Market_Filter"
-      ],
-      "sold": [
-        "ROL 羅林斯(害蟲控制)",
-        "LVS 拉斯維加斯金沙集團(酒店)"
-      ]
-    },
+    "holdings": [
+      {
+        "symbol": "EOSE",
+        "shares": 2334.0,
+        "weight": 3.46,
+        "price": 1.39,
+        "last_update": "2026-12-22 05:58:57"
+      },
+      {
+        "symbol": "BSX",
+        "shares": 306.0,
+        "weight": 14.86,
+        "price": 45.54,
+        "last_update": "2026-12-22 05:58:57"
+      },
+      {
+        "symbol": "AAOI",
+        "shares": 101.0,
+        "weight": 3.71,
+        "price": 34.4,
+        "last_update": "2026-12-22 05:58:57"
+      },
+      {
+        "symbol": "IREN",
+        "shares": 254.0,
+        "weight": 3.65,
+        "price": 13.5,
+        "last_update": "2026-12-22 05:58:57"
+      },
+      {
+        "symbol": "SMR",
+        "shares": 1234.0,
+        "weight": 3.96,
+        "price": 3.01,
+        "last_update": "2026-12-22 05:58:57"
+      },
+      {
+        "symbol": "FLNC",
+        "shares": 850.0,
+        "weight": 6.0,
+        "price": 6.61,
+        "last_update": "2026-12-22 05:58:57"
+      }
+    ],
     "meta": {
       "high_water_mark": 100000.0,
       "current_equity": 93731.04925894736,
-      "cash": 93731.04925894736,
+      "cash": 60315.30875635146,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794177768.258954,
-      "market_regime": "BEAR",
+      "market_regime": "REVERSION",
       "hard_kill_state": false,
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
-      "last_rebalance_date": "2026-12-08",
-      "last_update": "2026-12-19 05:59:48.611217"
+      "last_rebalance_date": "2026-12-22",
+      "last_update": "2026-12-22 05:58:57.334084"
     }
   },
   "TW": {
@@ -41908,7 +41943,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-22"
       ],
       "values": [
         1.0,
@@ -41939,13 +41975,14 @@
         1.0,
         1.0,
         1.035562,
-        1.047442
+        1.047442,
+        1.053331
       ],
       "metrics": {
-        "cagr": 54.36,
-        "sharpe": 3.818,
+        "cagr": 57.12,
+        "sharpe": 4.179,
         "max_dd": 0.0,
-        "total_return": 4.74,
+        "total_return": 5.33,
         "years": 0.1
       }
     },
@@ -44970,8 +45007,8 @@
       }
     ],
     "meta": {
-      "high_water_mark": 104744.162109375,
-      "current_equity": 104744.162109375,
+      "high_water_mark": 105333.1171875,
+      "current_equity": 105333.1171875,
       "cash": 0.0,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794173989.1586928,
@@ -44980,8 +45017,8 @@
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
-      "last_rebalance_date": "2026-12-08",
-      "last_update": "2026-12-19 05:37:18.896888"
+      "last_rebalance_date": "2026-12-22",
+      "last_update": "2026-12-22 05:36:36.527285"
     }
   },
   "TWETF": {

@@ -12092,7 +12092,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-22"
       ],
       "values": [
         1.0,
@@ -12123,11 +12124,12 @@
         0.878409,
         0.878409,
         0.878409,
+        0.878409,
         0.878409
       ],
       "metrics": {
-        "cagr": -70.3,
-        "sharpe": -6.006,
+        "cagr": -67.61,
+        "sharpe": -5.89,
         "max_dd": -12.89,
         "total_return": -12.16,
         "years": 0.1
@@ -15144,29 +15146,42 @@
       "2026-12-17": "美光科技(記憶體)(0%), 威騰電子(硬碟)(0%), Centene(醫療保險)(0%), 希捷科技(硬碟)(0%), 馬拉松石油(石油)(0%), 菲利普66(石油)(0%), 瓦莱羅能源(石油)(0%)",
       "2026-12-18": "美光科技(記憶體)(0%), 威騰電子(硬碟)(0%), Centene(醫療保險)(0%), 希捷科技(硬碟)(0%), 馬拉松石油(石油)(0%), 菲利普66(石油)(0%), 瓦莱羅能源(石油)(0%)"
     },
-    "holdings": [],
-    "cleared": {
-      "date": "2026-12-16",
-      "reasons": [
-        "Market_Filter"
-      ],
-      "sold": [
-        "PSX 菲利普66(石油)"
-      ]
-    },
+    "holdings": [
+      {
+        "symbol": "PSX",
+        "shares": 146.0,
+        "weight": 41.32,
+        "price": 248.6,
+        "last_update": "2026-12-22 06:04:33"
+      },
+      {
+        "symbol": "VLO",
+        "shares": 103.0,
+        "weight": 42.15,
+        "price": 360.98,
+        "last_update": "2026-12-22 06:04:33"
+      },
+      {
+        "symbol": "WDC",
+        "shares": 40.0,
+        "weight": 16.53,
+        "price": 366.45,
+        "last_update": "2026-12-22 06:04:33"
+      }
+    ],
     "meta": {
       "high_water_mark": 100835.59548950195,
       "current_equity": 87840.89883422852,
-      "cash": 87840.89883422852,
+      "cash": 0.0,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794178094.5620763,
-      "market_regime": "BEAR",
+      "market_regime": "REVERSION",
       "hard_kill_state": false,
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-11-10",
-      "last_update": "2026-12-19 06:05:21.324632"
+      "last_update": "2026-12-22 06:04:33.727398"
     }
   },
   "TW": {
