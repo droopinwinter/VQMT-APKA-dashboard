@@ -12097,7 +12097,8 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "values": [
         1.0,
@@ -12129,13 +12130,14 @@
         0.93731,
         0.93731,
         0.93731,
-        0.93731
+        0.93731,
+        0.922623
       ],
       "metrics": {
-        "cagr": -43.05,
-        "sharpe": -6.495,
-        "max_dd": -6.27,
-        "total_return": -6.27,
+        "cagr": -49.54,
+        "sharpe": -7.216,
+        "max_dd": -7.74,
+        "total_return": -7.74,
         "years": 0.1
       }
     },
@@ -15168,16 +15170,16 @@
       },
       {
         "symbol": "FLNC",
-        "shares": 850.0,
-        "weight": 6.0,
-        "price": 6.61,
-        "last_update": "2026-12-22 05:58:57"
+        "shares": 826.0,
+        "weight": 5.43,
+        "price": 6.07,
+        "last_update": "2026-12-23 05:59:05"
       }
     ],
     "meta": {
       "high_water_mark": 100000.0,
-      "current_equity": 93731.04925894736,
-      "cash": 60315.30875635146,
+      "current_equity": 92262.2783255577,
+      "cash": 60460.98876047133,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794177768.258954,
       "market_regime": "REVERSION",
@@ -15186,7 +15188,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-12-22",
-      "last_update": "2026-12-22 05:58:57.334084"
+      "last_update": "2026-12-23 05:59:05.561675"
     }
   },
   "TW": {
@@ -41960,7 +41962,8 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "values": [
         1.0,
@@ -41992,13 +41995,14 @@
         1.0,
         1.035562,
         1.047442,
-        1.053331
+        1.053331,
+        1.049328
       ],
       "metrics": {
-        "cagr": 57.12,
-        "sharpe": 4.179,
-        "max_dd": 0.0,
-        "total_return": 5.33,
+        "cagr": 50.53,
+        "sharpe": 3.771,
+        "max_dd": -0.38,
+        "total_return": 4.93,
         "years": 0.1
       }
     },
@@ -45017,25 +45021,67 @@
     "holdings": [
       {
         "symbol": "SPY",
-        "shares": 144.0,
-        "weight": 100.0,
-        "price": 696.15,
-        "last_update": "2026-12-17 05:36:37"
+        "shares": 137.0,
+        "weight": 94.89,
+        "price": 728.7,
+        "last_update": "2026-12-23 05:36:53"
+      },
+      {
+        "symbol": "INTW",
+        "shares": 149.0,
+        "weight": 0.7,
+        "price": 4.93,
+        "last_update": "2026-12-23 05:36:53"
+      },
+      {
+        "symbol": "MUU",
+        "shares": 47.0,
+        "weight": 0.63,
+        "price": 13.99,
+        "last_update": "2026-12-23 05:36:53"
+      },
+      {
+        "symbol": "NVDU",
+        "shares": 16.0,
+        "weight": 0.66,
+        "price": 42.27,
+        "last_update": "2026-12-23 05:36:53"
+      },
+      {
+        "symbol": "SOXL",
+        "shares": 18.0,
+        "weight": 0.65,
+        "price": 38.15,
+        "last_update": "2026-12-23 05:36:53"
+      },
+      {
+        "symbol": "TECL",
+        "shares": 11.0,
+        "weight": 1.03,
+        "price": 93.92,
+        "last_update": "2026-12-23 05:36:53"
+      },
+      {
+        "symbol": "TQQQ",
+        "shares": 29.0,
+        "weight": 1.44,
+        "price": 52.08,
+        "last_update": "2026-12-23 05:36:53"
       }
     ],
     "meta": {
       "high_water_mark": 105333.1171875,
-      "current_equity": 105333.1171875,
+      "current_equity": 104932.8017578125,
       "cash": 0.0,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794173989.1586928,
-      "market_regime": "HIGH_VOL",
+      "market_regime": "REVERSION",
       "hard_kill_state": false,
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-12-22",
-      "last_update": "2026-12-22 05:36:36.527285"
+      "last_update": "2026-12-23 05:36:53.320018"
     }
   },
   "TWETF": {
