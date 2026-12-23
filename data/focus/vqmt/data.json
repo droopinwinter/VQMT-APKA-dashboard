@@ -12102,7 +12102,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "values": [
         1.0,
@@ -12135,13 +12136,14 @@
         0.878409,
         0.878409,
         0.878409,
-        0.884173
+        0.884173,
+        0.886908
       ],
       "metrics": {
-        "cagr": -64.85,
-        "sharpe": -5.416,
+        "cagr": -63.07,
+        "sharpe": -5.163,
         "max_dd": -12.89,
-        "total_return": -11.58,
+        "total_return": -11.31,
         "years": 0.1
       }
     },
@@ -15161,23 +15163,30 @@
     "holdings": [
       {
         "symbol": "PSX",
-        "shares": 174.0,
-        "weight": 49.45,
-        "price": 251.31,
-        "last_update": "2026-12-23 06:04:38"
+        "shares": 147.0,
+        "weight": 41.6,
+        "price": 251.76,
+        "last_update": "2026-12-24 06:06:43"
       },
       {
         "symbol": "VLO",
-        "shares": 122.0,
-        "weight": 50.55,
-        "price": 365.69,
-        "last_update": "2026-12-23 06:04:38"
+        "shares": 103.0,
+        "weight": 42.65,
+        "price": 367.29,
+        "last_update": "2026-12-24 06:06:43"
+      },
+      {
+        "symbol": "WDC",
+        "shares": 39.0,
+        "weight": 15.75,
+        "price": 362.62,
+        "last_update": "2026-12-24 06:06:43"
       }
     ],
     "meta": {
       "high_water_mark": 100835.59548950195,
-      "current_equity": 88417.32989501953,
-      "cash": 75.21002197265625,
+      "current_equity": 88690.83010864258,
+      "cash": 0.0,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794178094.5620763,
       "market_regime": "REVERSION",
@@ -15186,7 +15195,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-11-10",
-      "last_update": "2026-12-23 06:04:38.697201"
+      "last_update": "2026-12-24 06:06:43.878730"
     }
   },
   "TW": {
