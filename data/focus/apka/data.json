@@ -12113,7 +12113,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-29"
       ],
       "values": [
         1.0,
@@ -12149,13 +12150,14 @@
         0.922623,
         0.933591,
         0.946884,
-        0.946884
+        0.946884,
+        0.948288
       ],
       "metrics": {
-        "cagr": -35.17,
-        "sharpe": -3.824,
+        "cagr": -32.68,
+        "sharpe": -3.654,
         "max_dd": -7.74,
-        "total_return": -5.31,
+        "total_return": -5.17,
         "years": 0.1
       }
     },
@@ -15163,10 +15165,10 @@
       },
       {
         "symbol": "BSX",
-        "shares": 339.0,
-        "weight": 16.84,
-        "price": 47.05,
-        "last_update": "2026-12-25 05:59:41"
+        "shares": 353.0,
+        "weight": 17.53,
+        "price": 47.04,
+        "last_update": "2026-12-29 06:00:14"
       },
       {
         "symbol": "AAOI",
@@ -15199,8 +15201,8 @@
     ],
     "meta": {
       "high_water_mark": 100000.0,
-      "current_equity": 94688.4382109642,
-      "cash": 58730.3788061142,
+      "current_equity": 94828.8489689827,
+      "cash": 58071.818793296814,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794177768.258954,
       "market_regime": "REVERSION",
@@ -15209,7 +15211,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-12-22",
-      "last_update": "2026-12-26 05:46:46.701075"
+      "last_update": "2026-12-29 06:00:14.804938"
     }
   },
   "TW": {
@@ -42022,7 +42024,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-29"
       ],
       "values": [
         1.0,
@@ -42058,13 +42061,14 @@
         1.049328,
         1.061158,
         1.068918,
-        1.068918
+        1.068918,
+        1.066699
       ],
       "metrics": {
-        "cagr": 69.76,
-        "sharpe": 4.762,
+        "cagr": 61.82,
+        "sharpe": 4.525,
         "max_dd": -0.38,
-        "total_return": 6.89,
+        "total_return": 6.67,
         "years": 0.1
       }
     },
@@ -45086,10 +45090,10 @@
     "holdings": [
       {
         "symbol": "SPY",
-        "shares": 137.0,
-        "weight": 94.89,
-        "price": 728.7,
-        "last_update": "2026-12-23 05:36:53"
+        "shares": 136.0,
+        "weight": 94.29,
+        "price": 738.58,
+        "last_update": "2026-12-29 05:36:56"
       },
       {
         "symbol": "INTW",
@@ -45136,8 +45140,8 @@
     ],
     "meta": {
       "high_water_mark": 106891.8173303604,
-      "current_equity": 106891.8173303604,
-      "cash": 0.0,
+      "current_equity": 106669.93223428726,
+      "cash": 738.5800170898438,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794173989.1586928,
       "market_regime": "REVERSION",
@@ -45146,7 +45150,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-12-22",
-      "last_update": "2026-12-26 05:35:39.327498"
+      "last_update": "2026-12-29 05:36:56.211620"
     }
   },
   "TWETF": {
