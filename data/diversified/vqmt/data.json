@@ -12111,7 +12111,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-28"
       ],
       "values": [
         1.0,
@@ -12145,11 +12146,12 @@
         0.937301,
         0.943278,
         0.951026,
+        0.951627,
         0.951627
       ],
       "metrics": {
-        "cagr": -32.54,
-        "sharpe": -3.32,
+        "cagr": -30.9,
+        "sharpe": -3.267,
         "max_dd": -6.99,
         "total_return": -4.84,
         "years": 0.1
@@ -15173,51 +15175,65 @@
     "holdings": [
       {
         "symbol": "VLO",
-        "shares": 58.0,
-        "weight": 22.19,
+        "shares": 42.0,
+        "weight": 16.04,
         "price": 365.52,
-        "last_update": "2026-12-25 21:01:35"
+        "last_update": "2026-12-28 22:38:36"
       },
       {
         "symbol": "CNC",
-        "shares": 192.0,
-        "weight": 13.13,
-        "price": 64.15,
-        "last_update": "2026-12-22 21:04:17"
+        "shares": 137.0,
+        "weight": 9.26,
+        "price": 64.35,
+        "last_update": "2026-12-28 22:38:36"
       },
       {
         "symbol": "CAH",
-        "shares": 93.0,
-        "weight": 26.85,
-        "price": 270.18,
-        "last_update": "2026-12-22 21:04:17"
+        "shares": 68.0,
+        "weight": 20.04,
+        "price": 278.85,
+        "last_update": "2026-12-28 22:38:36"
       },
       {
         "symbol": "HUM",
-        "shares": 23.0,
-        "weight": 10.46,
-        "price": 422.9,
-        "last_update": "2026-12-23 21:59:55"
+        "shares": 18.0,
+        "weight": 8.07,
+        "price": 435.11,
+        "last_update": "2026-12-28 22:38:36"
       },
       {
         "symbol": "TGT",
-        "shares": 69.0,
-        "weight": 11.79,
-        "price": 159.19,
-        "last_update": "2026-12-22 21:04:17"
+        "shares": 66.0,
+        "weight": 11.0,
+        "price": 157.95,
+        "last_update": "2026-12-28 22:38:36"
       },
       {
         "symbol": "VRSN",
-        "shares": 42.0,
-        "weight": 15.13,
+        "shares": 34.0,
+        "weight": 12.1,
         "price": 342.37,
-        "last_update": "2026-12-25 21:01:35"
+        "last_update": "2026-12-28 22:38:36"
+      },
+      {
+        "symbol": "BBY",
+        "shares": 70.0,
+        "weight": 6.83,
+        "price": 92.65,
+        "last_update": "2026-12-28 22:38:36"
+      },
+      {
+        "symbol": "MCK",
+        "shares": 14.0,
+        "weight": 16.65,
+        "price": 1092.86,
+        "last_update": "2026-12-28 22:38:36"
       }
     ],
     "meta": {
       "high_water_mark": 100860.36939239502,
       "current_equity": 95162.69886779784,
-      "cash": 388.66998291015625,
+      "cash": 350.30985260009766,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794151275.6386588,
       "market_regime": "REVERSION",
@@ -15225,8 +15241,8 @@
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
-      "last_rebalance_date": "2026-12-21",
-      "last_update": "2026-12-25 21:01:35.999100"
+      "last_rebalance_date": "2026-12-28",
+      "last_update": "2026-12-28 22:38:36.258928"
     }
   },
   "TW": {
@@ -26951,7 +26967,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-28"
       ],
       "values": [
         1.0,
@@ -26987,11 +27004,12 @@
         1.037006,
         1.037006,
         1.037006,
+        1.037006,
         1.037006
       ],
       "metrics": {
-        "cagr": 33.45,
-        "sharpe": 4.455,
+        "cagr": 31.11,
+        "sharpe": 4.386,
         "max_dd": 0.0,
         "total_return": 3.7,
         "years": 0.1
@@ -29927,7 +29945,7 @@
       "reset_anchor": false,
       "last_reset_date": null,
       "last_rebalance_date": "2026-11-09",
-      "last_update": "2026-12-25 20:31:57.203564"
+      "last_update": "2026-12-28 20:30:45.048304"
     }
   }
 }
