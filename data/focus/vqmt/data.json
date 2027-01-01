@@ -26958,7 +26958,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "values": [
         1.0,
@@ -26997,13 +26998,14 @@
         0.977523,
         0.977523,
         0.977523,
-        0.97652
+        0.97652,
+        0.953439
       ],
       "metrics": {
-        "cagr": -15.65,
-        "sharpe": -2.125,
-        "max_dd": -2.93,
-        "total_return": -2.35,
+        "cagr": -28.46,
+        "sharpe": -3.31,
+        "max_dd": -5.22,
+        "total_return": -4.66,
         "years": 0.1
       }
     },
@@ -29930,16 +29932,37 @@
     "holdings": [
       {
         "symbol": "2851.TW",
-        "shares": 2007.0,
-        "weight": 100.0,
-        "price": 48.7,
-        "last_update": "2026-12-30 13:58:28"
+        "shares": 541.0,
+        "weight": 26.93,
+        "price": 47.5,
+        "last_update": "2027-01-01 13:56:57"
+      },
+      {
+        "symbol": "2395.TW",
+        "shares": 27.0,
+        "weight": 22.89,
+        "price": 796.0,
+        "last_update": "2027-01-01 13:56:57"
+      },
+      {
+        "symbol": "2603.TW",
+        "shares": 105.0,
+        "weight": 29.66,
+        "price": 269.0,
+        "last_update": "2027-01-01 13:56:57"
+      },
+      {
+        "symbol": "6446.TW",
+        "shares": 14.0,
+        "weight": 20.51,
+        "price": 1440.0,
+        "last_update": "2027-01-01 13:56:57"
       }
     ],
     "meta": {
       "high_water_mark": 100596.19975280762,
-      "current_equity": 97651.95261001588,
-      "cash": 11.399547576918849,
+      "current_equity": 95343.89954757692,
+      "cash": 0.0,
       "soft_kill_state": "normal",
       "soft_kill_ts": 1794196470.3235135,
       "market_regime": "SIDEWAYS",
@@ -29947,8 +29970,8 @@
       "hard_kill_date": null,
       "reset_anchor": false,
       "last_reset_date": null,
-      "last_rebalance_date": "2026-11-10",
-      "last_update": "2026-12-31 13:54:25.423120"
+      "last_rebalance_date": "2027-01-01",
+      "last_update": "2027-01-01 13:56:57.681554"
     }
   }
 }
